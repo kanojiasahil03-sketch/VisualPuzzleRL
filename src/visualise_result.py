@@ -45,7 +45,8 @@ def visualise_solution(gen, pieces, env, model, output_dir='/tmp/puzzle_result')
     g          = gen.grid_rows
     cell_h     = gen.H // g
     cell_w     = gen.W // g
-    result_img = np.ones((gen.H, gen.W, 3), dtype=np.uint8) * 240
+    # Render solved image using actual piece contours
+    result_img = np.ones((gen.H, gen.W, 3), dtype=np.uint8) * 255
 
     for position in range(env.n_pieces):
         piece_idx = env.board[position]
@@ -56,45 +57,46 @@ def visualise_solution(gen, pieces, env, model, output_dir='/tmp/puzzle_result')
         row   = position // g
         col   = position % g
 
-        # Place piece at correct grid position
         bx, by, bw, bh = piece['bbox']
-        dst_x = col * cell_w
-        dst_y = row * cell_h
 
-        # Overlay piece using mask
+        # Target position in solved grid
+        dst_x = col * (gen.W // g)
+        dst_y = row * (gen.H // g)
+
         piece_img = piece['image']
         mask      = piece['mask']
         ph, pw    = piece_img.shape[:2]
 
-        # Clip to canvas bounds
-        x1 = max(0, dst_x)
-        y1 = max(0, dst_y)
+        # Clip bounds
+        x1 = max(0, dst_x); y1 = max(0, dst_y)
         x2 = min(gen.W, dst_x + pw)
         y2 = min(gen.H, dst_y + ph)
-        px1 = x1 - dst_x
-        py1 = y1 - dst_y
+        px1 = x1 - dst_x; py1 = y1 - dst_y
         px2 = px1 + (x2 - x1)
         py2 = py1 + (y2 - y1)
 
         if x2 <= x1 or y2 <= y1:
             continue
 
-        roi       = result_img[y1:y2, x1:x2]
-        p_crop    = piece_img[py1:py2, px1:px2]
-        m_crop    = mask[py1:py2, px1:px2]
-        m3        = cv.cvtColor(m_crop, cv.COLOR_GRAY2BGR)
-        fg        = cv.bitwise_and(p_crop, m3)
-        bg        = cv.bitwise_and(roi, cv.bitwise_not(m3))
+        roi    = result_img[y1:y2, x1:x2]
+        p_crop = piece_img[py1:py2, px1:px2]
+        m_crop = mask[py1:py2, px1:px2]
+
+        # Use actual piece contour mask
+        m3  = cv.cvtColor(m_crop, cv.COLOR_GRAY2BGR)
+        fg  = cv.bitwise_and(p_crop, m3)
+        bg  = cv.bitwise_and(roi, cv.bitwise_not(m3))
         result_img[y1:y2, x1:x2] = cv.add(fg, bg)
 
-        # Label
-        cx = dst_x + pw // 2
-        cy = dst_y + ph // 2
-        color = (0, 200, 0) if env.board[position] == env.correct_pos.get(piece_idx, -1) else (0, 0, 255)
+        # Draw thin cut lines between pieces
+        color = (0, 200, 0) if env.board[position] == env.correct_pos.get(
+            piece_idx, -1) else (0, 0, 255)
         cv.putText(result_img, f'P{piece_idx}',
-                   (min(cx-20, gen.W-60), min(cy+10, gen.H-10)),
-                   cv.FONT_HERSHEY_SIMPLEX, 0.7, color, 2)
-
+                   (min(dst_x + pw//2 - 15, gen.W-50),
+                    min(dst_y + ph//2 + 8, gen.H-10)),
+                   cv.FONT_HERSHEY_SIMPLEX, 0.5, color, 2)
+        
+        
     cv.imwrite(f'{output_dir}/3_ppo_solved.png', result_img)
 
     # ── Image 4: Ground truth ─────────────────────────────────
@@ -119,7 +121,7 @@ def visualise_solution(gen, pieces, env, model, output_dir='/tmp/puzzle_result')
         return out
 
     sc_r  = label(sc_r,  '1. Scattered (input)')
-    res_r = label(res_r, f'2. PPO Solved ({correct_count}/9 correct)')
+    res_r = label(res_r, f'2. PPO Solved ({correct_count}/{env.n_pieces} correct)')
     gt_r  = label(gt_r,  '3. Ground Truth')
 
     comparison = np.hstack([sc_r, res_r, gt_r])
