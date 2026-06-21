@@ -1,0 +1,73 @@
+/home/sahil/.local/lib/python3.10/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+
+=== portrait 3x3 ===
+Image loaded: 800x800
+Grid: 3x3 = 9 pieces
+Generated 9 pieces
+Piece 0: extracted 4 edges
+Piece 1: extracted 4 edges
+Piece 2: extracted 4 edges
+Piece 3: extracted 4 edges
+Piece 4: extracted 4 edges
+Piece 5: extracted 4 edges
+Piece 6: extracted 4 edges
+Piece 7: extracted 4 edges
+Piece 8: extracted 4 edges
+Building compatibility matrix (9x9x4x4)...
+Matrix built.
+
+PPO Result: 9/9 correct
+
+Placement log:
+  Piece 7 → Position 7 ✅
+  Piece 1 → Position 1 ✅
+  Piece 5 → Position 5 ✅
+  Piece 0 → Position 0 ✅
+  Piece 8 → Position 8 ✅
+  Piece 2 → Position 2 ✅
+  Piece 4 → Position 4 ✅
+  Piece 3 → Position 3 ✅
+  Piece 6 → Position 6 ✅
+
+Images saved to /home/sahil/puzzle_rl/results/stage1_demo/portrait_3x3/
+  1_scattered.png     - input
+  2_cuts.png          - cut lines visualised
+  3_ppo_solved.png    - PPO solution
+  4_ground_truth.png  - original image
+  5_comparison.png    - side by side
+
+=== portrait 4x4 ===
+Image loaded: 800x800
+Grid: 4x4 = 16 pieces
+Generated 16 pieces
+Piece 0: extracted 4 edges
+Piece 1: extracted 4 edges
+Piece 2: extracted 4 edges
+Piece 3: extracted 4 edges
+Piece 4: extracted 4 edges
+Piece 5: extracted 4 edges
+Piece 6: extracted 4 edges
+Piece 7: extracted 4 edges
+Piece 8: extracted 4 edges
+Piece 9: extracted 4 edges
+Piece 10: extracted 4 edges
+Piece 11: extracted 4 edges
+Piece 12: extracted 4 edges
+Piece 13: extracted 4 edges
+Piece 14: extracted 4 edges
+Piece 15: extracted 4 edges
+Building compatibility matrix (16x16x4x4)...
+Matrix built.
+Traceback (most recent call last):
+  File "/home/sahil/puzzle_rl/src/stage1_demo.py", line 48, in <module>
+    visualise_solution(gen, pieces, env, model, output_dir=out_dir)
+  File "/home/sahil/puzzle_rl/src/visualise_result.py", line 18, in visualise_solution
+    obs, _ = env.reset(seed=42)
+  File "/home/sahil/puzzle_rl/src/puzzle_env.py", line 90, in reset
+    return self._get_obs(), {}
+  File "/home/sahil/puzzle_rl/src/puzzle_env.py", line 77, in _get_obs
+    nb_scores     = self._get_neighbour_scores(current_piece)
+  File "/home/sahil/puzzle_rl/src/puzzle_env.py", line 57, in _get_neighbour_scores
+    if col < g-1 and self.board[row*g+col+1] >= 0:
+IndexError: index 16 is out of bounds for axis 0 with size 16
