@@ -91,15 +91,48 @@ for p in pieces:
     pts_p = np.float32([kp_p[m.queryIdx].pt for m in good])
     pts_r = np.float32([kp_ref[m.trainIdx].pt for m in good])
     H_mat,mask_h = cv.findHomography(pts_p, pts_r, cv.RANSAC, 5.0)
-    if H_mat is None: continue
+    if H_mat is None:
+        print(f"  Piece {p['idx']}: homography failed — using keypoint voting")
+        H_mat = None
 
-    valid_h = is_valid_homography(H_mat, p['image'].shape, relaxed=False)
     relaxed = False
+    valid_h = False
+    if H_mat is not None:
+        valid_h = is_valid_homography(H_mat, p['image'].shape, relaxed=False)
+        if not valid_h:
+            valid_h = is_valid_homography(H_mat, p['image'].shape, relaxed=True)
+            relaxed = True
+
+    # Fallback: use median keypoint location in reference
     if not valid_h:
-        valid_h = is_valid_homography(H_mat, p['image'].shape, relaxed=True)
-        relaxed = True
-    if not valid_h:
-        print(f"  Piece {p['idx']}: homography invalid")
+        print(f"  Piece {p['idx']}: homography invalid — using keypoint voting fallback")
+        # Find where matched keypoints cluster in reference
+        ref_pts = np.float32([kp_ref[m.trainIdx].pt for m in good[:30]])
+        cx = int(np.median(ref_pts[:,0]))
+        cy = int(np.median(ref_pts[:,1]))
+        ph,pw = p['image'].shape[:2]
+        # Scale piece to ~10% of reference
+        sc = min(RW*0.35/pw, RH*0.35/ph, 1.0)
+        nw,nh = max(int(pw*sc),10), max(int(ph*sc),10)
+        # Place centred on cluster
+        rx = max(0, min(cx-nw//2, RW-nw))
+        ry = max(0, min(cy-nh//2, RH-nh))
+        pr = cv.resize(p['image'], (nw,nh))
+        mr = cv.resize(p['mask'],  (nw,nh))
+        # Create full-size warped image
+        warped = np.zeros((RH,RW,3), dtype=np.uint8)
+        warped_mask = np.zeros((RH,RW), dtype=np.uint8)
+        warped[ry:ry+nh, rx:rx+nw] = pr
+        warped_mask[ry:ry+nh, rx:rx+nw] = mr
+        inliers = len(good)
+        score = min(inliers/50.0, 1.0) * 0.5  # lower confidence
+        ys,xs = np.where(warped_mask>128)
+        if len(xs)==0: continue
+        piece_placements.append({
+            'idx':p['idx'],'warped':warped,'warped_mask':warped_mask,
+            'inliers':inliers,'score':score
+        })
+        print(f"  Piece {p['idx']}: fallback placed at ({rx},{ry}) score={score:.2f}")
         continue
 
     warped      = cv.warpPerspective(p['image'],H_mat,(RW,RH),borderValue=(200,200,200))
