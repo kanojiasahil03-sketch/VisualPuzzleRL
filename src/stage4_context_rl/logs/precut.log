@@ -1,0 +1,188 @@
+nohup: ignoring input
+Pre-generating 203 images x 4 seeds = 812 files
+[  1/203] saved=4 failed=0 | elapsed=0s remaining=0s
+[  2/203] saved=8 failed=0 | elapsed=7s remaining=724s
+[  3/203] saved=12 failed=0 | elapsed=7s remaining=480s
+[  4/203] saved=16 failed=0 | elapsed=7s remaining=358s
+[  5/203] saved=20 failed=0 | elapsed=7s remaining=285s
+[  6/203] saved=24 failed=0 | elapsed=7s remaining=237s
+[  7/203] saved=28 failed=0 | elapsed=7s remaining=202s
+[  8/203] saved=32 failed=0 | elapsed=7s remaining=176s
+[  9/203] saved=36 failed=0 | elapsed=7s remaining=155s
+[ 10/203] saved=40 failed=0 | elapsed=7s remaining=139s
+[ 11/203] saved=[ 11/203] saved=44 failed=0 | elapsed=41[ 12/203] saved=48 failed=0 | elapsed=7s remaining=118s
+[ 13/203] saved=52[ 13/203] saved=52 failed=0 | elapsed=[ 14/203] saved=56 [ 14/203] saved=56 failed=0 | elapsed[ 15/203] saved=60 f[ 15/203] saved=60 failed=0 | elaps[ 16/203] saved=64 failed=0 | elapsed=8s remaining=94s
+[ 17/203] saved=68 faile[ 17/203] saved=68 failed=0 | e[ 18/203] saved=72 failed=[ 18/203] saved=72 failed=0 |[ 19/203] saved=76 failed=0 [ 19/203] saved=76 failed=0[ 20/203] saved=80 failed=0 | [ 20/203] saved=80 failed[ 21/203] saved=84 failed=0 | elapsed=9s remaining=82s
+[ 22/203] saved=88 failed=0 | elap[ 22/203] saved=88 fai[ 23/203] saved=92 failed=0 | elaps[ 23/203] saved=92 fa[ 24/203] saved=96 failed=0 | elapse[ 24/203] saved=96 f[ 25/203] saved=100 failed=0 | elapsed=11s remaining=78s
+[ 26/203] saved=104 failed=0 | elapsed=11s remaining=77s
+[ 27/203] saved=108 failed=0 | elapsed=[ 27/203] saved=10[ 28/203] saved=112 failed=0 | elapsed=1[ 28/203] saved=1[ 29/203] saved=116 failed=0 | elapsed=12[ 29/203] saved=[ 30/203] saved=120 failed=0 | elapsed=13s[ 30/203] saved[ 31/203] saved=124 failed=0 | elapsed=13s remaining=72s
+[ 32/203] saved=128 failed=0 | elapsed=13s remaining=71s
+[ 33/203] saved=132 failed=0 | elapsed=14s re[ 33/203] sa[ 34/203] saved=136 failed=0 | elapsed=14s remaining=70s
+[ 35/203] saved=140 failed=0 | elapsed=14s rema[ 35/203] [ 36/203] saved=144 failed=0 | elapsed=15s remaining=69s
+[ 37/203] saved=148 failed=0 | elapsed=15s remain[ 37/203[ 38/203] saved=152 failed=0 | elapsed=16s remaining=68s
+[ 39/203] saved=156 failed=0 | elapsed=16s remaining=67s
+[ 40/203] saved=160 failed=0 | elapsed=16s remaining=67s
+[ 41/203] saved=164 failed=0 | elapsed=17s remaining=[ 41[ 42/203] saved=168 failed=0 | elapsed=17s remaining=66s
+[ 43/203] saved=172 failed=0 | elapsed=18s remaining=66s
+[ 44/203] saved=176 failed=0 | elapsed=18s remaining=65s
+[ 45/203] saved=180 failed=0 | elapsed=18s remaining=65s
+[ 46/203] saved=184 failed=0 | elapsed=19s remaining=64s
+[ 47/203] saved=188 failed=0 | elapsed=19s remaining=64s
+[ 48/203] saved=192 failed=0 | elapsed=20s remaining=63s
+[ 49/203] saved=196 failed=0 | elapsed=20s remaining=62s
+[ 50/203] saved=200 failed=0 | elapsed=20s remaining=62s
+[ 51/203] saved=204 failed=0 | elapsed=21s remaining=61s
+[ 52/203] saved=208 failed=0 | elapsed=21s remaining=61s
+[ 53/203] saved=212 failed=0 | elapsed=21s remaining=61s
+[ 54/203] saved=216 failed=0 | elapsed=22s remaining=59s
+[ 55/203] saved=220 failed=0 | elapsed=22s remaining=59s
+[ 56/203] saved=224 failed=0 | elapsed=22s remaining=58s
+[ 57/203] saved=228 failed=0 | elapsed=23s remaining=58s
+[ 58/203] saved=232 failed=0 | elapsed=23s remaining=58s
+[ 59/203] saved=236 failed=0 | elapsed=23s remaining=57s
+[ 60/203] saved=240 failed=0 | elapsed=24s remaining=56s
+[ 61/203] saved=244 failed=0 | elapsed=24s remaining=56s
+[ 62/203] saved=248 failed=0 | elapsed=24s remaining=55s
+[ 63/203] saved=252 failed=0 | elapsed=25s remaining=55s
+[ 64/203] saved=256 failed=0 | elapsed=25s remaining=55s
+[ 65/203] saved=260 failed=0 | elapsed=26s remaining=55s
+[ 66/203] saved=264 failed=0 | elapsed=26s remaining=54s
+[ 67/203] saved=268 failed=0 | elapsed=26s remaining=54s
+[ 68/203] saved=272 failed=0 | elapsed=27s remaining=53s
+[ 69/203] saved=276 failed=0 | elapsed=27s remaining=53s
+[ 70/203] saved=280 failed=0 | elapsed=28s remaining=52s
+[ 71/203] saved=284 failed=0 | elapsed=28s remaining=52s
+[ 72/203] saved=288 failed=0 | elapsed=28s remaining=51s
+[ 73/203] saved=292 failed=0 | elapsed=29s remaining=51s
+[ 74/203] saved=296 failed=0 | elapsed=29s remaining=50s
+[ 75/203] saved=300 failed=0 | elapsed=29s remaining=50s
+[ 76/203] saved=304 failed=0 | elapsed=29s remaining=49s
+[ 77/203] saved=308 failed=0 | elapsed=30s remaining=49s
+[ 78/203] saved=312 failed=0 | elapsed=30s remaining=48s
+[ 79/203] saved=316 failed=0 | elapsed=30s remaining=47s
+[ 80/203] saved=320 failed=0 | elapsed=30s remaining=47s
+[ 81/203] saved=324 failed=0 | elapsed=31s remaining=46s
+[ 82/203] saved=328 failed=0 | elapsed=31s remaining=46s
+[ 83/203] saved=332 failed=0 | elapsed=31s remaining=45s
+[ 84/203] saved=336 failed=0 | elapsed=31s remaining=44s
+[ 85/203] saved=340 failed=0 | elapsed=32s remaining=44s
+[ 86/203] saved=344 failed=0 | elapsed=32s remaining=43s
+[ 87/203] saved=348 failed=0 | elapsed=32s remaining=43s
+[ 88/203] saved=352 failed=0 | elapsed=33s remaining=43s
+[ 89/203] saved=356 failed=0 | elapsed=33s remaining=42s
+[ 90/203] saved=360 failed=0 | elapsed=33s remaining=42s
+[ 91/203] saved=364 failed=0 | elapsed=33s remaining=41s
+[ 92/203] saved=368 failed=0 | elapsed=34s remaining=41s
+[ 93/203] saved=372 failed=0 | elapsed=34s remaining=40s
+[ 94/203] saved=376 failed=0 | elapsed=34s remaining=40s
+[ 95/203] saved=380 failed=0 | elapsed=35s remaining=39s
+[ 96/203] saved=384 failed=0 | elapsed=35s remaining=39s
+[ 97/203] saved=388 failed=0 | elapsed=35s remaining=39s
+[ 98/203] saved=392 failed=0 | elapsed=36s remaining=38s
+[ 99/203] saved=396 failed=0 | elapsed=36s remaining=38s
+[100/203] saved=400 failed=0 | elapsed=36s remaining=38s
+[101/203] saved=404 failed=0 | elapsed=37s remaining=37s
+[102/203] saved=408 failed=0 | elapsed=37s remaining=37s
+[103/203] saved=412 failed=0 | elapsed=37s remaining=36s
+[104/203] saved=416 failed=0 | elapsed=38s remaining=36s
+[105/203] saved=420 failed=0 | elapsed=38s remaining=36s
+[106/203] saved=424 failed=0 | elapsed=39s remaining=35s
+[107/203] saved=428 failed=0 | elapsed=39s remaining=35s
+[108/203] saved=432 failed=0 | elapsed=39s remaining=34s
+[109/203] saved=436 failed=0 | elapsed=39s remaining=34s
+[110/203] saved=440 failed=0 | elapsed=40s remaining=33s
+[111/203] saved=444 failed=0 | elapsed=40s remaining=33s
+[112/203] saved=448 failed=0 | elapsed=40s remaining=33s
+[113/203] saved=452 failed=0 | elapsed=40s remaining=32s
+[114/203] saved=456 failed=0 | elapsed=41s remaining=32s
+[115/203] saved=460 failed=0 | elapsed=41s remaining=31s
+[116/203] saved=464 failed=0 | elapsed=41s remaining=31s
+[117/203] saved=468 failed=0 | elapsed=42s remaining=31s
+[118/203] saved=472 failed=0 | elapsed=42s remaining=30s
+[119/203] saved=476 failed=0 | elapsed=43s remaining=30s
+[120/203] saved=480 failed=0 | elapsed=43s remaining=30s
+[121/203] saved=484 failed=0 | elapsed=43s remaining=29s
+[122/203] saved=488 failed=0 | elapsed=43s remaining=29s
+[123/203] saved=492 failed=0 | elapsed=44s remaining=29s
+[124/203] saved=496 failed=0 | elapsed=44s remaining=28s
+[125/203] saved=500 failed=0 | elapsed=44s remaining=28s
+[126/203] saved=504 failed=0 | elapsed=45s remaining=27s
+[127/203] saved=508 failed=0 | elapsed=45s remaining=27s
+[128/203] saved=512 failed=0 | elapsed=45s remaining=26s
+[129/203] saved=516 failed=0 | elapsed=45s remaining=26s
+[130/203] saved=520 failed=0 | elapsed=46s remaining=26s
+[131/203] saved=524 failed=0 | elapsed=46s remaining=25s
+[132/203] saved=528 failed=0 | elapsed=46s remaining=25s
+[133/203] saved=532 failed=0 | elapsed=46s remaining=24s
+[134/203] saved=536 failed=0 | elapsed=47s remaining=24s
+[135/203] saved=540 failed=0 | elapsed=47s remaining=24s
+[136/203] saved=544 failed=0 | elapsed=47s remaining=23s
+[137/203] saved=548 failed=0 | elapsed=47s remaining=23s
+[138/203] saved=552 failed=0 | elapsed=47s remaining=22s
+[139/203] saved=556 failed=0 | elapsed=48s remaining=22s
+[140/203] saved=560 failed=0 | elapsed=48s remaining=22s
+[141/203] saved=564 failed=0 | elapsed=48s remaining=21s
+[142/203] saved=568 failed=0 | elapsed=49s remaining=21s
+[143/203] saved=572 failed=0 | elapsed=49s remaining=21s
+[144/203] saved=576 failed=0 | elapsed=50s remaining=20s
+[145/203] saved=580 failed=0 | elapsed=50s remaining=20s
+[146/203] saved=584 failed=0 | elapsed=50s remaining=20s
+[147/203] saved=588 failed=0 | elapsed=51s remaining=19s
+[148/203] saved=592 failed=0 | elapsed=51s remaining=19s
+[149/203] saved=596 failed=0 | elapsed=51s remaining=19s
+[150/203] saved=600 failed=0 | elapsed=52s remaining=18s
+[151/203] saved=604 failed=0 | elapsed=52s remaining=18s
+[152/203] saved=608 failed=0 | elapsed=52s remaining=17s
+[153/203] saved=612 failed=0 | elapsed=52s remaining=17s
+[154/203] saved=616 failed=0 | elapsed=53s remaining=17s
+[155/203] saved=620 failed=0 | elapsed=53s remaining=16s
+[156/203] saved=624 failed=0 | elapsed=53s remaining=16s
+[157/203] saved=628 failed=0 | elapsed=54s remaining=16s
+[158/203] saved=632 failed=0 | elapsed=54s remaining=15s
+[159/203] saved=636 failed=0 | elapsed=54s remaining=15s
+[160/203] saved=640 failed=0 | elapsed=54s remaining=15s
+[161/203] saved=644 failed=0 | elapsed=55s remaining=14s
+[162/203] saved=648 failed=0 | elapsed=55s remaining=14s
+[163/203] saved=652 failed=0 | elapsed=55s remaining=14s
+[164/203] saved=656 failed=0 | elapsed=55s remaining=13s
+[165/203] saved=660 failed=0 | elapsed=56s remaining=13s
+[166/203] saved=664 failed=0 | elapsed=56s remaining=12s
+[167/203] saved=668 failed=0 | elapsed=56s remaining=12s
+[168/203] saved=672 failed=0 | elapsed=57s remaining=12s
+[169/203] saved=676 failed=0 | elapsed=57s remaining=12s
+[170/203] saved=680 failed=0 | elapsed=58s remaining=11s
+[171/203] saved=684 failed=0 | elapsed=58s remaining=11s
+[172/203] saved=688 failed=0 | elapsed=58s remaining=11s
+[173/203] saved=692 failed=0 | elapsed=59s remaining=10s
+[174/203] saved=696 failed=0 | elapsed=59s remaining=10s
+[175/203] saved=700 failed=0 | elapsed=60s remaining=10s
+[176/203] saved=704 failed=0 | elapsed=60s remaining=9s
+[177/203] saved=708 failed=0 | elapsed=60s remaining=9s
+[178/203] saved=712 failed=0 | elapsed=61s remaining=9s
+[179/203] saved=716 failed=0 | elapsed=61s remaining=8s
+[180/203] saved=720 failed=0 | elapsed=61s remaining=8s
+[181/203] saved=724 failed=0 | elapsed=62s remaining=7s
+[182/203] saved=728 failed=0 | elapsed=62s remaining=7s
+[183/203] saved=732 failed=0 | elapsed=62s remaining=7s
+[184/203] saved=736 failed=0 | elapsed=63s remaining=6s
+[185/203] saved=740 failed=0 | elapsed=63s remaining=6s
+[186/203] saved=744 failed=0 | elapsed=63s remaining=6s
+[187/203] saved=748 failed=0 | elapsed=64s remaining=5s
+[188/203] saved=752 failed=0 | elapsed=64s remaining=5s
+[189/203] saved=756 failed=0 | elapsed=64s remaining=5s
+[190/203] saved=760 failed=0 | elapsed=64s remaining=4s
+[191/203] saved=764 failed=0 | elapsed=65s remaining=4s
+[192/203] saved=768 failed=0 | elapsed=65s remaining=4s
+[193/203] saved=772 failed=0 | elapsed=65s remaining=3s
+[194/203] saved=776 failed=0 | elapsed=65s remaining=3s
+[195/203] saved=780 failed=0 | elapsed=66s remaining=3s
+[196/203] saved=784 failed=0 | elapsed=66s remaining=2s
+[197/203] saved=788 failed=0 | elapsed=66s remaining=2s
+[198/203] saved=792 failed=0 | elapsed=67s remaining=2s
+[199/203] saved=796 failed=0 | elapsed=67s remaining=1s
+[200/203] saved=800 failed=0 | elapsed=67s remaining=1s
+[201/203] saved=804 failed=0 | elapsed=68s remaining=1s
+[202/203] saved=808 failed=0 | elapsed=68s remaining=0s
+[203/203] saved=812 failed=0 | elapsed=73s remaining=0s
+
+Done. 812 files in 73s

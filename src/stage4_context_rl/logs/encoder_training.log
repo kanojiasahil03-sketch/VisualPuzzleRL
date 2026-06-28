@@ -1,0 +1,11 @@
+nohup: ignoring input
+[Dataset] 812 precut puzzles
+Training: 30 epochs | batch=32 | device=cpu
+  Epoch   1/30 | loss=2.2399
+  Epoch   5/30 | loss=1.8519
+  Epoch  10/30 | loss=1.8515
+  Epoch  15/30 | loss=1.5335
+  Epoch  20/30 | loss=1.4688
+  Epoch  25/30 | loss=1.4385
+  Epoch  30/30 | loss=1.4277
+Done. Best loss: 1.4232 | Saved to models/encoders
