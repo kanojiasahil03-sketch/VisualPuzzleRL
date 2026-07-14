@@ -1,0 +1,262 @@
+{
+  "source": "simulated_irregular_cut_generator",
+  "cut_type": "simulated_irregular_non_lock_cut_pieces",
+  "source_image": "WhatsApp_Image_2026-06-14_at_11.23.03.jpg",
+  "seed": 1021,
+  "image_width": 700,
+  "image_height": 941,
+  "num_pieces": 12,
+  "original_path": "original.png",
+  "pieces": [
+    {
+      "piece_id": 0,
+      "bbox": [
+        419,
+        531,
+        700,
+        784
+      ],
+      "mask_path": "masks/piece_000.bmp",
+      "piece_image_path": "piece_000.png"
+    },
+    {
+      "piece_id": 1,
+      "bbox": [
+        0,
+        571,
+        419,
+        941
+      ],
+      "mask_path": "masks/piece_001.bmp",
+      "piece_image_path": "piece_001.png"
+    },
+    {
+      "piece_id": 2,
+      "bbox": [
+        180,
+        91,
+        422,
+        458
+      ],
+      "mask_path": "masks/piece_002.bmp",
+      "piece_image_path": "piece_002.png"
+    },
+    {
+      "piece_id": 3,
+      "bbox": [
+        507,
+        343,
+        700,
+        556
+      ],
+      "mask_path": "masks/piece_003.bmp",
+      "piece_image_path": "piece_003.png"
+    },
+    {
+      "piece_id": 4,
+      "bbox": [
+        262,
+        609,
+        700,
+        941
+      ],
+      "mask_path": "masks/piece_004.bmp",
+      "piece_image_path": "piece_004.png"
+    },
+    {
+      "piece_id": 5,
+      "bbox": [
+        358,
+        334,
+        525,
+        600
+      ],
+      "mask_path": "masks/piece_005.bmp",
+      "piece_image_path": "piece_005.png"
+    },
+    {
+      "piece_id": 6,
+      "bbox": [
+        0,
+        0,
+        454,
+        302
+      ],
+      "mask_path": "masks/piece_006.bmp",
+      "piece_image_path": "piece_006.png"
+    },
+    {
+      "piece_id": 7,
+      "bbox": [
+        414,
+        0,
+        700,
+        383
+      ],
+      "mask_path": "masks/piece_007.bmp",
+      "piece_image_path": "piece_007.png"
+    },
+    {
+      "piece_id": 8,
+      "bbox": [
+        89,
+        395,
+        397,
+        583
+      ],
+      "mask_path": "masks/piece_008.bmp",
+      "piece_image_path": "piece_008.png"
+    },
+    {
+      "piece_id": 9,
+      "bbox": [
+        0,
+        346,
+        195,
+        631
+      ],
+      "mask_path": "masks/piece_009.bmp",
+      "piece_image_path": "piece_009.png"
+    },
+    {
+      "piece_id": 10,
+      "bbox": [
+        0,
+        147,
+        183,
+        380
+      ],
+      "mask_path": "masks/piece_010.bmp",
+      "piece_image_path": "piece_010.png"
+    },
+    {
+      "piece_id": 11,
+      "bbox": [
+        470,
+        361,
+        664,
+        544
+      ],
+      "mask_path": "masks/piece_011.bmp",
+      "piece_image_path": "piece_011.png"
+    }
+  ],
+  "true_edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      11
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      3,
+      11
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      10
+    ]
+  ],
+  "coverage_stats": {
+    "total_pixels": 658700,
+    "covered_pixels": 658700,
+    "missing_pixels": 0,
+    "overlap_pixels": 0,
+    "covered_ratio": 1.0,
+    "missing_ratio": 0.0,
+    "overlap_ratio": 0.0
+  },
+  "notes": {
+    "no_jigsaw_locks": true,
+    "no_tabs_or_holes": true,
+    "no_square_grid_final_claim": true,
+    "true_edges_source": "derived_from_mask_contact_radius_1",
+    "metadata_not_given_to_policy": true
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "source": "simulated_irregular_cut_generator",
+  "cut_type": "simulated_irregular_non_lock_cut_pieces",
+  "source_image": "IMG_2651.jpg",
+  "seed": 20018,
+  "image_width": 700,
+  "image_height": 933,
+  "num_pieces": 12,
+  "original_path": "original.png",
+  "pieces": [
+    {
+      "piece_id": 0,
+      "bbox": [
+        0,
+        452,
+        265,
+        933
+      ],
+      "mask_path": "masks/piece_000.bmp",
+      "piece_image_path": "piece_000.png"
+    },
+    {
+      "piece_id": 1,
+      "bbox": [
+        243,
+        414,
+        476,
+        793
+      ],
+      "mask_path": "masks/piece_001.bmp",
+      "piece_image_path": "piece_001.png"
+    },
+    {
+      "piece_id": 2,
+      "bbox": [
+        0,
+        0,
+        292,
+        398
+      ],
+      "mask_path": "masks/piece_002.bmp",
+      "piece_image_path": "piece_002.png"
+    },
+    {
+      "piece_id": 3,
+      "bbox": [
+        493,
+        0,
+        700,
+        263
+      ],
+      "mask_path": "masks/piece_003.bmp",
+      "piece_image_path": "piece_003.png"
+    },
+    {
+      "piece_id": 4,
+      "bbox": [
+        203,
+        761,
+        613,
+        933
+      ],
+      "mask_path": "masks/piece_004.bmp",
+      "piece_image_path": "piece_004.png"
+    },
+    {
+      "piece_id": 5,
+      "bbox": [
+        288,
+        136,
+        639,
+        439
+      ],
+      "mask_path": "masks/piece_005.bmp",
+      "piece_image_path": "piece_005.png"
+    },
+    {
+      "piece_id": 6,
+      "bbox": [
+        207,
+        555,
+        585,
+        928
+      ],
+      "mask_path": "masks/piece_006.bmp",
+      "piece_image_path": "piece_006.png"
+    },
+    {
+      "piece_id": 7,
+      "bbox": [
+        0,
+        198,
+        396,
+        476
+      ],
+      "mask_path": "masks/piece_007.bmp",
+      "piece_image_path": "piece_007.png"
+    },
+    {
+      "piece_id": 8,
+      "bbox": [
+        471,
+        516,
+        700,
+        724
+      ],
+      "mask_path": "masks/piece_008.bmp",
+      "piece_image_path": "piece_008.png"
+    },
+    {
+      "piece_id": 9,
+      "bbox": [
+        562,
+        720,
+        700,
+        933
+      ],
+      "mask_path": "masks/piece_009.bmp",
+      "piece_image_path": "piece_009.png"
+    },
+    {
+      "piece_id": 10,
+      "bbox": [
+        266,
+        0,
+        592,
+        233
+      ],
+      "mask_path": "masks/piece_010.bmp",
+      "piece_image_path": "piece_010.png"
+    },
+    {
+      "piece_id": 11,
+      "bbox": [
+        442,
+        259,
+        700,
+        535
+      ],
+      "mask_path": "masks/piece_011.bmp",
+      "piece_image_path": "piece_011.png"
+    }
+  ],
+  "true_edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      1,
+      11
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      3,
+      10
+    ],
+    [
+      3,
+      11
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      8,
+      11
+    ]
+  ],
+  "coverage_stats": {
+    "total_pixels": 653100,
+    "covered_pixels": 653100,
+    "missing_pixels": 0,
+    "overlap_pixels": 0,
+    "covered_ratio": 1.0,
+    "missing_ratio": 0.0,
+    "overlap_ratio": 0.0
+  },
+  "notes": {
+    "no_jigsaw_locks": true,
+    "no_tabs_or_holes": true,
+    "no_square_grid_final_claim": true,
+    "true_edges_source": "derived_from_mask_contact_radius_1",
+    "metadata_not_given_to_policy": true
+  }
+}

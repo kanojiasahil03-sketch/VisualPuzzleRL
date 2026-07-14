@@ -1,0 +1,266 @@
+{
+  "source": "simulated_irregular_cut_generator",
+  "cut_type": "simulated_irregular_non_lock_cut_pieces",
+  "source_image": "WhatsApp_Image_2026-06-02_at_23.45.16_1.jpg",
+  "seed": 10107,
+  "image_width": 640,
+  "image_height": 480,
+  "num_pieces": 12,
+  "original_path": "original.png",
+  "pieces": [
+    {
+      "piece_id": 0,
+      "bbox": [
+        0,
+        275,
+        124,
+        480
+      ],
+      "mask_path": "masks/piece_000.bmp",
+      "piece_image_path": "piece_000.png"
+    },
+    {
+      "piece_id": 1,
+      "bbox": [
+        331,
+        258,
+        510,
+        480
+      ],
+      "mask_path": "masks/piece_001.bmp",
+      "piece_image_path": "piece_001.png"
+    },
+    {
+      "piece_id": 2,
+      "bbox": [
+        232,
+        199,
+        497,
+        267
+      ],
+      "mask_path": "masks/piece_002.bmp",
+      "piece_image_path": "piece_002.png"
+    },
+    {
+      "piece_id": 3,
+      "bbox": [
+        505,
+        63,
+        640,
+        297
+      ],
+      "mask_path": "masks/piece_003.bmp",
+      "piece_image_path": "piece_003.png"
+    },
+    {
+      "piece_id": 4,
+      "bbox": [
+        455,
+        231,
+        640,
+        480
+      ],
+      "mask_path": "masks/piece_004.bmp",
+      "piece_image_path": "piece_004.png"
+    },
+    {
+      "piece_id": 5,
+      "bbox": [
+        221,
+        0,
+        472,
+        237
+      ],
+      "mask_path": "masks/piece_005.bmp",
+      "piece_image_path": "piece_005.png"
+    },
+    {
+      "piece_id": 6,
+      "bbox": [
+        326,
+        0,
+        640,
+        121
+      ],
+      "mask_path": "masks/piece_006.bmp",
+      "piece_image_path": "piece_006.png"
+    },
+    {
+      "piece_id": 7,
+      "bbox": [
+        79,
+        243,
+        251,
+        413
+      ],
+      "mask_path": "masks/piece_007.bmp",
+      "piece_image_path": "piece_007.png"
+    },
+    {
+      "piece_id": 8,
+      "bbox": [
+        74,
+        307,
+        346,
+        480
+      ],
+      "mask_path": "masks/piece_008.bmp",
+      "piece_image_path": "piece_008.png"
+    },
+    {
+      "piece_id": 9,
+      "bbox": [
+        235,
+        219,
+        434,
+        413
+      ],
+      "mask_path": "masks/piece_009.bmp",
+      "piece_image_path": "piece_009.png"
+    },
+    {
+      "piece_id": 10,
+      "bbox": [
+        0,
+        0,
+        233,
+        280
+      ],
+      "mask_path": "masks/piece_010.bmp",
+      "piece_image_path": "piece_010.png"
+    },
+    {
+      "piece_id": 11,
+      "bbox": [
+        466,
+        103,
+        640,
+        245
+      ],
+      "mask_path": "masks/piece_011.bmp",
+      "piece_image_path": "piece_011.png"
+    }
+  ],
+  "true_edges": [
+    [
+      0,
+      7
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      3,
+      11
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      8,
+      9
+    ]
+  ],
+  "coverage_stats": {
+    "total_pixels": 307200,
+    "covered_pixels": 307200,
+    "missing_pixels": 0,
+    "overlap_pixels": 0,
+    "covered_ratio": 1.0,
+    "missing_ratio": 0.0,
+    "overlap_ratio": 0.0
+  },
+  "notes": {
+    "no_jigsaw_locks": true,
+    "no_tabs_or_holes": true,
+    "no_square_grid_final_claim": true,
+    "true_edges_source": "derived_from_mask_contact_radius_1",
+    "metadata_not_given_to_policy": true
+  }
+}

@@ -1,0 +1,45 @@
+Pre-generating 42 images x 4 seeds = 168 files
+[  1/42] saved=4 failed=0 | elapsed=1s remaining=41s
+[  2/42] saved=8 failed=0 | elapsed=3s remaining=59s
+[  3/42] saved=12 failed=0 | elapsed=5s remaining=65s
+[  4/42] saved=16 failed=0 | elapsed=6s remaining=54s
+[  5/42] saved=20 failed=0 | elapsed=16s remaining=118s
+[  6/42] saved=24 failed=0 | elapsed=22s remaining=133s
+[  7/42] saved=28 failed=0 | elapsed=28s remaining=141s
+[  8/42] saved=32 failed=0 | elapsed=30s remaining=127s
+[  9/42] saved=36 failed=0 | elapsed=40s remaining=146s
+[ 10/42] saved=40 failed=0 | elapsed=49s remaining=158s
+[ 11/42] saved=44 failed=0 | elapsed=51s remaining=144s
+[ 12/42] saved=48 failed=0 | elapsed=53s remaining=132s
+[ 13/42] saved=52 failed=0 | elapsed=63s remaining=140s
+[ 14/42] saved=56 failed=0 | elapsed=72s remaining=145s
+[ 15/42] saved=60 failed=0 | elapsed=82s remaining=148s
+[ 16/42] saved=64 failed=0 | elapsed=92s remaining=149s
+[ 17/42] saved=68 failed=0 | elapsed=96s remaining=142s
+[ 18/42] saved=72 failed=0 | elapsed=125s remaining=166s
+[ 19/42] saved=76 failed=0 | elapsed=125s remaining=151s
+[ 20/42] saved=80 failed=0 | elapsed=125s remaining=138s
+[ 21/42] saved=84 failed=0 | elapsed=126s remaining=126s
+[ 22/42] saved=88 failed=0 | elapsed=127s remaining=115s
+[ 23/42] saved=92 failed=0 | elapsed=128s remaining=106s
+[ 24/42] saved=96 failed=0 | elapsed=130s remaining=98s
+[ 25/42] saved=100 failed=0 | elapsed=132s remaining=90s
+[ 26/42] saved=104 failed=0 | elapsed=134s remaining=83s
+[ 27/42] saved=108 failed=0 | elapsed=136s remaining=76s
+[ 28/42] saved=112 failed=0 | elapsed=139s remaining=69s
+[ 29/42] saved=116 failed=0 | elapsed=141s remaining=63s
+[ 30/42] saved=120 failed=0 | elapsed=143s remaining=57s
+[ 31/42] saved=124 failed=0 | elapsed=145s remaining=51s
+[ 32/42] saved=128 failed=0 | elapsed=147s remaining=46s
+[ 33/42] saved=132 failed=0 | elapsed=149s remaining=41s
+[ 34/42] saved=136 failed=0 | elapsed=151s remaining=35s
+[ 35/42] saved=140 failed=0 | elapsed=153s remaining=31s
+[ 36/42] saved=144 failed=0 | elapsed=155s remaining=26s
+[ 37/42] saved=148 failed=0 | elapsed=157s remaining=21s
+[ 38/42] saved=152 failed=0 | elapsed=158s remaining=17s
+[ 39/42] saved=156 failed=0 | elapsed=160s remaining=12s
+[ 40/42] saved=160 failed=0 | elapsed=162s remaining=8s
+[ 41/42] saved=164 failed=0 | elapsed=164s remaining=4s
+[ 42/42] saved=168 failed=0 | elapsed=166s remaining=0s
+
+Done. 168 files in 166s

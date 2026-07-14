@@ -1,0 +1,3375 @@
+nohup: ignoring input
+[GraphEnv] 203 images | n_pieces=4 | grid=8x8
+[GraphEnv] 203 images | n_pieces=4 | grid=8x8
+[GraphEnv] 203 images | n_pieces=4 | grid=8x8
+[GraphEnv] 203 images | n_pieces=4 | grid=8x8
+[GraphEnv] 203 images | n_pieces=4 | grid=8x8
+Using cpu device
+EXPERIMENT 6: 1M steps, 4 pieces, from scratch
+Logging to models/ppo_exp6_1M/stage_0_4p/tb/MaskablePPO_1
+---------------------------------------
+| curriculum/              |          |
+|    n_pieces              | 4        |
+|    stage                 | 0        |
+| puzzle/                  |          |
+|    invalid_action_rate   | 0        |
+|    mean_adjacency_reward | 0.315    |
+|    mean_colour_reward    | 0.824    |
+|    mean_completion       | 0.64     |
+|    mean_final_similarity | 0.17     |
+| time/                    |          |
+|    fps                   | 105      |
+|    iterations            | 1        |
+|    time_elapsed          | 77       |
+|    total_timesteps       | 8192     |
+---------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.306       |
+|    mean_colour_reward    | 0.867       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.158       |
+| time/                    |             |
+|    fps                   | 89          |
+|    iterations            | 2           |
+|    time_elapsed          | 182         |
+|    total_timesteps       | 16384       |
+| train/                   |             |
+|    approx_kl             | 0.014868913 |
+|    clip_fraction         | 0.294       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -7          |
+|    explained_variance    | -0.1        |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.146      |
+|    n_updates             | 10          |
+|    policy_gradient_loss  | -0.0566     |
+|    value_loss            | 0.113       |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.345       |
+|    mean_colour_reward    | 0.838       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.106       |
+| time/                    |             |
+|    fps                   | 87          |
+|    iterations            | 3           |
+|    time_elapsed          | 280         |
+|    total_timesteps       | 24576       |
+| train/                   |             |
+|    approx_kl             | 0.016702933 |
+|    clip_fraction         | 0.356       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.93       |
+|    explained_variance    | 0.919       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.155      |
+|    n_updates             | 20          |
+|    policy_gradient_loss  | -0.0653     |
+|    value_loss            | 0.0353      |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.307       |
+|    mean_colour_reward    | 0.833       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.143       |
+| time/                    |             |
+|    fps                   | 86          |
+|    iterations            | 4           |
+|    time_elapsed          | 380         |
+|    total_timesteps       | 32768       |
+| train/                   |             |
+|    approx_kl             | 0.017605918 |
+|    clip_fraction         | 0.38        |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.91       |
+|    explained_variance    | 0.935       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.146      |
+|    n_updates             | 30          |
+|    policy_gradient_loss  | -0.0685     |
+|    value_loss            | 0.0352      |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.326       |
+|    mean_colour_reward    | 0.865       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.159       |
+| time/                    |             |
+|    fps                   | 85          |
+|    iterations            | 5           |
+|    time_elapsed          | 481         |
+|    total_timesteps       | 40960       |
+| train/                   |             |
+|    approx_kl             | 0.018874247 |
+|    clip_fraction         | 0.392       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.9        |
+|    explained_variance    | 0.937       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.155      |
+|    n_updates             | 40          |
+|    policy_gradient_loss  | -0.0704     |
+|    value_loss            | 0.0335      |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.285       |
+|    mean_colour_reward    | 0.85        |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.108       |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 6           |
+|    time_elapsed          | 578         |
+|    total_timesteps       | 49152       |
+| train/                   |             |
+|    approx_kl             | 0.020637566 |
+|    clip_fraction         | 0.424       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.88       |
+|    explained_variance    | 0.94        |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.155      |
+|    n_updates             | 50          |
+|    policy_gradient_loss  | -0.0729     |
+|    value_loss            | 0.0348      |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.325       |
+|    mean_colour_reward    | 0.815       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.148       |
+| time/                    |             |
+|    fps                   | 85          |
+|    iterations            | 7           |
+|    time_elapsed          | 672         |
+|    total_timesteps       | 57344       |
+| train/                   |             |
+|    approx_kl             | 0.021431908 |
+|    clip_fraction         | 0.439       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.88       |
+|    explained_variance    | 0.942       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.157      |
+|    n_updates             | 60          |
+|    policy_gradient_loss  | -0.0742     |
+|    value_loss            | 0.0329      |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.289       |
+|    mean_colour_reward    | 0.785       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.159       |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 8           |
+|    time_elapsed          | 780         |
+|    total_timesteps       | 65536       |
+| train/                   |             |
+|    approx_kl             | 0.023459405 |
+|    clip_fraction         | 0.441       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.86       |
+|    explained_variance    | 0.94        |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.147      |
+|    n_updates             | 70          |
+|    policy_gradient_loss  | -0.0749     |
+|    value_loss            | 0.0327      |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.308       |
+|    mean_colour_reward    | 0.815       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.156       |
+| time/                    |             |
+|    fps                   | 83          |
+|    iterations            | 9           |
+|    time_elapsed          | 881         |
+|    total_timesteps       | 73728       |
+| train/                   |             |
+|    approx_kl             | 0.024732344 |
+|    clip_fraction         | 0.468       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.85       |
+|    explained_variance    | 0.944       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.155      |
+|    n_updates             | 80          |
+|    policy_gradient_loss  | -0.0774     |
+|    value_loss            | 0.0317      |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.296       |
+|    mean_colour_reward    | 0.809       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.166       |
+| time/                    |             |
+|    fps                   | 82          |
+|    iterations            | 10          |
+|    time_elapsed          | 989         |
+|    total_timesteps       | 81920       |
+| train/                   |             |
+|    approx_kl             | 0.024823815 |
+|    clip_fraction         | 0.477       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.83       |
+|    explained_variance    | 0.943       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.148      |
+|    n_updates             | 90          |
+|    policy_gradient_loss  | -0.0776     |
+|    value_loss            | 0.0326      |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.31        |
+|    mean_colour_reward    | 0.857       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.181       |
+| time/                    |             |
+|    fps                   | 82          |
+|    iterations            | 11          |
+|    time_elapsed          | 1087        |
+|    total_timesteps       | 90112       |
+| train/                   |             |
+|    approx_kl             | 0.027158163 |
+|    clip_fraction         | 0.489       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.81       |
+|    explained_variance    | 0.94        |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.166      |
+|    n_updates             | 100         |
+|    policy_gradient_loss  | -0.0791     |
+|    value_loss            | 0.0341      |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.313       |
+|    mean_colour_reward    | 0.809       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.167       |
+| time/                    |             |
+|    fps                   | 83          |
+|    iterations            | 12          |
+|    time_elapsed          | 1182        |
+|    total_timesteps       | 98304       |
+| train/                   |             |
+|    approx_kl             | 0.027210454 |
+|    clip_fraction         | 0.484       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.78       |
+|    explained_variance    | 0.943       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.17       |
+|    n_updates             | 110         |
+|    policy_gradient_loss  | -0.0781     |
+|    value_loss            | 0.0333      |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.321       |
+|    mean_colour_reward    | 0.82        |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.162       |
+| time/                    |             |
+|    fps                   | 83          |
+|    iterations            | 13          |
+|    time_elapsed          | 1278        |
+|    total_timesteps       | 106496      |
+| train/                   |             |
+|    approx_kl             | 0.028056372 |
+|    clip_fraction         | 0.487       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.76       |
+|    explained_variance    | 0.943       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.163      |
+|    n_updates             | 120         |
+|    policy_gradient_loss  | -0.0783     |
+|    value_loss            | 0.0333      |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.336       |
+|    mean_colour_reward    | 0.793       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.163       |
+| time/                    |             |
+|    fps                   | 83          |
+|    iterations            | 14          |
+|    time_elapsed          | 1376        |
+|    total_timesteps       | 114688      |
+| train/                   |             |
+|    approx_kl             | 0.029260911 |
+|    clip_fraction         | 0.498       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.73       |
+|    explained_variance    | 0.942       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.156      |
+|    n_updates             | 130         |
+|    policy_gradient_loss  | -0.0791     |
+|    value_loss            | 0.0334      |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.302       |
+|    mean_colour_reward    | 0.819       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.184       |
+| time/                    |             |
+|    fps                   | 83          |
+|    iterations            | 15          |
+|    time_elapsed          | 1477        |
+|    total_timesteps       | 122880      |
+| train/                   |             |
+|    approx_kl             | 0.029404318 |
+|    clip_fraction         | 0.504       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.71       |
+|    explained_variance    | 0.94        |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.166      |
+|    n_updates             | 140         |
+|    policy_gradient_loss  | -0.0786     |
+|    value_loss            | 0.0352      |
+------------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.295      |
+|    mean_colour_reward    | 0.808      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.137      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 16         |
+|    time_elapsed          | 1574       |
+|    total_timesteps       | 131072     |
+| train/                   |            |
+|    approx_kl             | 0.03161061 |
+|    clip_fraction         | 0.515      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -6.69      |
+|    explained_variance    | 0.941      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.152     |
+|    n_updates             | 150        |
+|    policy_gradient_loss  | -0.0803    |
+|    value_loss            | 0.0346     |
+-----------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.301       |
+|    mean_colour_reward    | 0.847       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.189       |
+| time/                    |             |
+|    fps                   | 83          |
+|    iterations            | 17          |
+|    time_elapsed          | 1664        |
+|    total_timesteps       | 139264      |
+| train/                   |             |
+|    approx_kl             | 0.031515047 |
+|    clip_fraction         | 0.511       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.67       |
+|    explained_variance    | 0.939       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.158      |
+|    n_updates             | 160         |
+|    policy_gradient_loss  | -0.0792     |
+|    value_loss            | 0.0359      |
+------------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.324      |
+|    mean_colour_reward    | 0.836      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.119      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 18         |
+|    time_elapsed          | 1765       |
+|    total_timesteps       | 147456     |
+| train/                   |            |
+|    approx_kl             | 0.03280026 |
+|    clip_fraction         | 0.517      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -6.65      |
+|    explained_variance    | 0.942      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.163     |
+|    n_updates             | 170        |
+|    policy_gradient_loss  | -0.0802    |
+|    value_loss            | 0.0349     |
+-----------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.332       |
+|    mean_colour_reward    | 0.822       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.127       |
+| time/                    |             |
+|    fps                   | 83          |
+|    iterations            | 19          |
+|    time_elapsed          | 1854        |
+|    total_timesteps       | 155648      |
+| train/                   |             |
+|    approx_kl             | 0.033437543 |
+|    clip_fraction         | 0.526       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.62       |
+|    explained_variance    | 0.938       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.163      |
+|    n_updates             | 180         |
+|    policy_gradient_loss  | -0.0812     |
+|    value_loss            | 0.037       |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.333       |
+|    mean_colour_reward    | 0.806       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.152       |
+| time/                    |             |
+|    fps                   | 83          |
+|    iterations            | 20          |
+|    time_elapsed          | 1963        |
+|    total_timesteps       | 163840      |
+| train/                   |             |
+|    approx_kl             | 0.034884512 |
+|    clip_fraction         | 0.531       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.6        |
+|    explained_variance    | 0.942       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.158      |
+|    n_updates             | 190         |
+|    policy_gradient_loss  | -0.0805     |
+|    value_loss            | 0.0348      |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.339       |
+|    mean_colour_reward    | 0.846       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.149       |
+| time/                    |             |
+|    fps                   | 83          |
+|    iterations            | 21          |
+|    time_elapsed          | 2066        |
+|    total_timesteps       | 172032      |
+| train/                   |             |
+|    approx_kl             | 0.035724703 |
+|    clip_fraction         | 0.533       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.57       |
+|    explained_variance    | 0.94        |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.167      |
+|    n_updates             | 200         |
+|    policy_gradient_loss  | -0.081      |
+|    value_loss            | 0.0348      |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.318       |
+|    mean_colour_reward    | 0.804       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.131       |
+| time/                    |             |
+|    fps                   | 83          |
+|    iterations            | 22          |
+|    time_elapsed          | 2166        |
+|    total_timesteps       | 180224      |
+| train/                   |             |
+|    approx_kl             | 0.037144676 |
+|    clip_fraction         | 0.54        |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.55       |
+|    explained_variance    | 0.942       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.17       |
+|    n_updates             | 210         |
+|    policy_gradient_loss  | -0.0808     |
+|    value_loss            | 0.0351      |
+------------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.337      |
+|    mean_colour_reward    | 0.827      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.166      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 23         |
+|    time_elapsed          | 2260       |
+|    total_timesteps       | 188416     |
+| train/                   |            |
+|    approx_kl             | 0.03806143 |
+|    clip_fraction         | 0.546      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -6.52      |
+|    explained_variance    | 0.938      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.15      |
+|    n_updates             | 220        |
+|    policy_gradient_loss  | -0.0798    |
+|    value_loss            | 0.0347     |
+-----------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.296       |
+|    mean_colour_reward    | 0.816       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.129       |
+| time/                    |             |
+|    fps                   | 83          |
+|    iterations            | 24          |
+|    time_elapsed          | 2352        |
+|    total_timesteps       | 196608      |
+| train/                   |             |
+|    approx_kl             | 0.039603908 |
+|    clip_fraction         | 0.555       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.5        |
+|    explained_variance    | 0.942       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.154      |
+|    n_updates             | 230         |
+|    policy_gradient_loss  | -0.0816     |
+|    value_loss            | 0.0351      |
+------------------------------------------
+/home/sahil/.local/lib/python3.10/site-packages/sb3_contrib/common/maskable/evaluation.py:73: UserWarning: Evaluation environment is not wrapped with a ``Monitor`` wrapper. This may result in reporting modified episode lengths and rewards, if other wrappers happen to modify these. Consider wrapping environment first with ``Monitor`` wrapper.
+  warnings.warn(
+Eval num_timesteps=200000, episode_reward=2.41 +/- 0.19
+Episode length: 4.00 +/- 0.00
+-----------------------------------------
+| eval/                   |             |
+|    mean_ep_length       | 4           |
+|    mean_reward          | 2.41        |
+| time/                   |             |
+|    total_timesteps      | 200000      |
+| train/                  |             |
+|    approx_kl            | 0.039712764 |
+|    clip_fraction        | 0.553       |
+|    clip_range           | 0.15        |
+|    entropy_loss         | -6.48       |
+|    explained_variance   | 0.938       |
+|    learning_rate        | 0.0001      |
+|    loss                 | -0.162      |
+|    n_updates            | 240         |
+|    policy_gradient_loss | -0.0807     |
+|    value_loss           | 0.0365      |
+-----------------------------------------
+New best mean reward!
+---------------------------------------
+| curriculum/              |          |
+|    n_pieces              | 4        |
+|    stage                 | 0        |
+| puzzle/                  |          |
+|    invalid_action_rate   | 0        |
+|    mean_adjacency_reward | 0.315    |
+|    mean_colour_reward    | 0.843    |
+|    mean_completion       | 0.64     |
+|    mean_final_similarity | 0.213    |
+| time/                    |          |
+|    fps                   | 83       |
+|    iterations            | 25       |
+|    time_elapsed          | 2443     |
+|    total_timesteps       | 204800   |
+---------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.325      |
+|    mean_colour_reward    | 0.842      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.156      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 26         |
+|    time_elapsed          | 2539       |
+|    total_timesteps       | 212992     |
+| train/                   |            |
+|    approx_kl             | 0.04137723 |
+|    clip_fraction         | 0.565      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -6.47      |
+|    explained_variance    | 0.939      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.161     |
+|    n_updates             | 250        |
+|    policy_gradient_loss  | -0.0822    |
+|    value_loss            | 0.0349     |
+-----------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.336       |
+|    mean_colour_reward    | 0.758       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.163       |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 27          |
+|    time_elapsed          | 2624        |
+|    total_timesteps       | 221184      |
+| train/                   |             |
+|    approx_kl             | 0.042029947 |
+|    clip_fraction         | 0.573       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.44       |
+|    explained_variance    | 0.939       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.169      |
+|    n_updates             | 260         |
+|    policy_gradient_loss  | -0.0817     |
+|    value_loss            | 0.0353      |
+------------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.356      |
+|    mean_colour_reward    | 0.849      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.125      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 28         |
+|    time_elapsed          | 2729       |
+|    total_timesteps       | 229376     |
+| train/                   |            |
+|    approx_kl             | 0.04317493 |
+|    clip_fraction         | 0.564      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -6.41      |
+|    explained_variance    | 0.939      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.168     |
+|    n_updates             | 270        |
+|    policy_gradient_loss  | -0.0812    |
+|    value_loss            | 0.0363     |
+-----------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.346       |
+|    mean_colour_reward    | 0.783       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.113       |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 29          |
+|    time_elapsed          | 2820        |
+|    total_timesteps       | 237568      |
+| train/                   |             |
+|    approx_kl             | 0.045580246 |
+|    clip_fraction         | 0.575       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.39       |
+|    explained_variance    | 0.938       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.161      |
+|    n_updates             | 280         |
+|    policy_gradient_loss  | -0.0822     |
+|    value_loss            | 0.0363      |
+------------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.326      |
+|    mean_colour_reward    | 0.849      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.215      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 30         |
+|    time_elapsed          | 2906       |
+|    total_timesteps       | 245760     |
+| train/                   |            |
+|    approx_kl             | 0.04684931 |
+|    clip_fraction         | 0.58       |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -6.37      |
+|    explained_variance    | 0.936      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.158     |
+|    n_updates             | 290        |
+|    policy_gradient_loss  | -0.0819    |
+|    value_loss            | 0.0383     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.322      |
+|    mean_colour_reward    | 0.824      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.148      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 31         |
+|    time_elapsed          | 3008       |
+|    total_timesteps       | 253952     |
+| train/                   |            |
+|    approx_kl             | 0.04827447 |
+|    clip_fraction         | 0.588      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -6.35      |
+|    explained_variance    | 0.936      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.162     |
+|    n_updates             | 300        |
+|    policy_gradient_loss  | -0.0828    |
+|    value_loss            | 0.037      |
+-----------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.311       |
+|    mean_colour_reward    | 0.801       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.13        |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 32          |
+|    time_elapsed          | 3119        |
+|    total_timesteps       | 262144      |
+| train/                   |             |
+|    approx_kl             | 0.047803134 |
+|    clip_fraction         | 0.588       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.32       |
+|    explained_variance    | 0.936       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.17       |
+|    n_updates             | 310         |
+|    policy_gradient_loss  | -0.0828     |
+|    value_loss            | 0.0371      |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.32        |
+|    mean_colour_reward    | 0.856       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.171       |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 33          |
+|    time_elapsed          | 3216        |
+|    total_timesteps       | 270336      |
+| train/                   |             |
+|    approx_kl             | 0.048700478 |
+|    clip_fraction         | 0.584       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.3        |
+|    explained_variance    | 0.937       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.162      |
+|    n_updates             | 320         |
+|    policy_gradient_loss  | -0.0825     |
+|    value_loss            | 0.0365      |
+------------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.339      |
+|    mean_colour_reward    | 0.878      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.134      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 34         |
+|    time_elapsed          | 3320       |
+|    total_timesteps       | 278528     |
+| train/                   |            |
+|    approx_kl             | 0.04986293 |
+|    clip_fraction         | 0.597      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -6.28      |
+|    explained_variance    | 0.933      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.156     |
+|    n_updates             | 330        |
+|    policy_gradient_loss  | -0.0837    |
+|    value_loss            | 0.0383     |
+-----------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.3         |
+|    mean_colour_reward    | 0.831       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.154       |
+| time/                    |             |
+|    fps                   | 83          |
+|    iterations            | 35          |
+|    time_elapsed          | 3420        |
+|    total_timesteps       | 286720      |
+| train/                   |             |
+|    approx_kl             | 0.051291555 |
+|    clip_fraction         | 0.597       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.24       |
+|    explained_variance    | 0.936       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.158      |
+|    n_updates             | 340         |
+|    policy_gradient_loss  | -0.0828     |
+|    value_loss            | 0.0367      |
+------------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.319      |
+|    mean_colour_reward    | 0.848      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.105      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 36         |
+|    time_elapsed          | 3511       |
+|    total_timesteps       | 294912     |
+| train/                   |            |
+|    approx_kl             | 0.05251482 |
+|    clip_fraction         | 0.603      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -6.22      |
+|    explained_variance    | 0.936      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.143     |
+|    n_updates             | 350        |
+|    policy_gradient_loss  | -0.0833    |
+|    value_loss            | 0.0369     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.296      |
+|    mean_colour_reward    | 0.822      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.109      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 37         |
+|    time_elapsed          | 3613       |
+|    total_timesteps       | 303104     |
+| train/                   |            |
+|    approx_kl             | 0.05124195 |
+|    clip_fraction         | 0.601      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -6.19      |
+|    explained_variance    | 0.936      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.156     |
+|    n_updates             | 360        |
+|    policy_gradient_loss  | -0.0833    |
+|    value_loss            | 0.0385     |
+-----------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.359       |
+|    mean_colour_reward    | 0.855       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.164       |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 38          |
+|    time_elapsed          | 3705        |
+|    total_timesteps       | 311296      |
+| train/                   |             |
+|    approx_kl             | 0.054759417 |
+|    clip_fraction         | 0.606       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.16       |
+|    explained_variance    | 0.935       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.15       |
+|    n_updates             | 370         |
+|    policy_gradient_loss  | -0.0826     |
+|    value_loss            | 0.039       |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.351       |
+|    mean_colour_reward    | 0.824       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.144       |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 39          |
+|    time_elapsed          | 3797        |
+|    total_timesteps       | 319488      |
+| train/                   |             |
+|    approx_kl             | 0.054992184 |
+|    clip_fraction         | 0.613       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.12       |
+|    explained_variance    | 0.933       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.16       |
+|    n_updates             | 380         |
+|    policy_gradient_loss  | -0.0835     |
+|    value_loss            | 0.04        |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.339       |
+|    mean_colour_reward    | 0.777       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.128       |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 40          |
+|    time_elapsed          | 3891        |
+|    total_timesteps       | 327680      |
+| train/                   |             |
+|    approx_kl             | 0.054726444 |
+|    clip_fraction         | 0.615       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.09       |
+|    explained_variance    | 0.933       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.159      |
+|    n_updates             | 390         |
+|    policy_gradient_loss  | -0.0834     |
+|    value_loss            | 0.0388      |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.36        |
+|    mean_colour_reward    | 0.865       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.158       |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 41          |
+|    time_elapsed          | 3974        |
+|    total_timesteps       | 335872      |
+| train/                   |             |
+|    approx_kl             | 0.054808885 |
+|    clip_fraction         | 0.614       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.06       |
+|    explained_variance    | 0.93        |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.165      |
+|    n_updates             | 400         |
+|    policy_gradient_loss  | -0.0838     |
+|    value_loss            | 0.0406      |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.383       |
+|    mean_colour_reward    | 0.822       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.144       |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 42          |
+|    time_elapsed          | 4064        |
+|    total_timesteps       | 344064      |
+| train/                   |             |
+|    approx_kl             | 0.056136757 |
+|    clip_fraction         | 0.619       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -6.04       |
+|    explained_variance    | 0.931       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.156      |
+|    n_updates             | 410         |
+|    policy_gradient_loss  | -0.0844     |
+|    value_loss            | 0.0406      |
+------------------------------------------
+----------------------------------------
+| curriculum/              |           |
+|    n_pieces              | 4         |
+|    stage                 | 0         |
+| puzzle/                  |           |
+|    invalid_action_rate   | 0         |
+|    mean_adjacency_reward | 0.35      |
+|    mean_colour_reward    | 0.831     |
+|    mean_completion       | 0.64      |
+|    mean_final_similarity | 0.133     |
+| time/                    |           |
+|    fps                   | 84        |
+|    iterations            | 43        |
+|    time_elapsed          | 4152      |
+|    total_timesteps       | 352256    |
+| train/                   |           |
+|    approx_kl             | 0.0585588 |
+|    clip_fraction         | 0.622     |
+|    clip_range            | 0.15      |
+|    entropy_loss          | -6.01     |
+|    explained_variance    | 0.931     |
+|    learning_rate         | 0.0001    |
+|    loss                  | -0.155    |
+|    n_updates             | 420       |
+|    policy_gradient_loss  | -0.0833   |
+|    value_loss            | 0.0406    |
+----------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.355       |
+|    mean_colour_reward    | 0.863       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.165       |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 44          |
+|    time_elapsed          | 4255        |
+|    total_timesteps       | 360448      |
+| train/                   |             |
+|    approx_kl             | 0.059354294 |
+|    clip_fraction         | 0.632       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -5.98       |
+|    explained_variance    | 0.927       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.145      |
+|    n_updates             | 430         |
+|    policy_gradient_loss  | -0.084      |
+|    value_loss            | 0.043       |
+------------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.323      |
+|    mean_colour_reward    | 0.811      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.143      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 45         |
+|    time_elapsed          | 4343       |
+|    total_timesteps       | 368640     |
+| train/                   |            |
+|    approx_kl             | 0.06068998 |
+|    clip_fraction         | 0.631      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -5.93      |
+|    explained_variance    | 0.927      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.158     |
+|    n_updates             | 440        |
+|    policy_gradient_loss  | -0.0839    |
+|    value_loss            | 0.0431     |
+-----------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.357       |
+|    mean_colour_reward    | 0.828       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.147       |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 46          |
+|    time_elapsed          | 4443        |
+|    total_timesteps       | 376832      |
+| train/                   |             |
+|    approx_kl             | 0.061184525 |
+|    clip_fraction         | 0.634       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -5.88       |
+|    explained_variance    | 0.923       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.155      |
+|    n_updates             | 450         |
+|    policy_gradient_loss  | -0.0855     |
+|    value_loss            | 0.0446      |
+------------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.375       |
+|    mean_colour_reward    | 0.829       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.144       |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 47          |
+|    time_elapsed          | 4538        |
+|    total_timesteps       | 385024      |
+| train/                   |             |
+|    approx_kl             | 0.063712925 |
+|    clip_fraction         | 0.641       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -5.84       |
+|    explained_variance    | 0.924       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.158      |
+|    n_updates             | 460         |
+|    policy_gradient_loss  | -0.0851     |
+|    value_loss            | 0.0432      |
+------------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.378      |
+|    mean_colour_reward    | 0.855      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.146      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 48         |
+|    time_elapsed          | 4636       |
+|    total_timesteps       | 393216     |
+| train/                   |            |
+|    approx_kl             | 0.06560305 |
+|    clip_fraction         | 0.651      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -5.81      |
+|    explained_variance    | 0.921      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.148     |
+|    n_updates             | 470        |
+|    policy_gradient_loss  | -0.0853    |
+|    value_loss            | 0.0452     |
+-----------------------------------------
+/home/sahil/.local/lib/python3.10/site-packages/sb3_contrib/common/maskable/evaluation.py:73: UserWarning: Evaluation environment is not wrapped with a ``Monitor`` wrapper. This may result in reporting modified episode lengths and rewards, if other wrappers happen to modify these. Consider wrapping environment first with ``Monitor`` wrapper.
+  warnings.warn(
+Eval num_timesteps=400000, episode_reward=2.77 +/- 0.13
+Episode length: 4.00 +/- 0.00
+----------------------------------------
+| eval/                   |            |
+|    mean_ep_length       | 4          |
+|    mean_reward          | 2.77       |
+| time/                   |            |
+|    total_timesteps      | 400000     |
+| train/                  |            |
+|    approx_kl            | 0.06691376 |
+|    clip_fraction        | 0.652      |
+|    clip_range           | 0.15       |
+|    entropy_loss         | -5.73      |
+|    explained_variance   | 0.92       |
+|    learning_rate        | 0.0001     |
+|    loss                 | -0.148     |
+|    n_updates            | 480        |
+|    policy_gradient_loss | -0.0856    |
+|    value_loss           | 0.046      |
+----------------------------------------
+New best mean reward!
+---------------------------------------
+| curriculum/              |          |
+|    n_pieces              | 4        |
+|    stage                 | 0        |
+| puzzle/                  |          |
+|    invalid_action_rate   | 0        |
+|    mean_adjacency_reward | 0.402    |
+|    mean_colour_reward    | 0.89     |
+|    mean_completion       | 0.64     |
+|    mean_final_similarity | 0.149    |
+| time/                    |          |
+|    fps                   | 84       |
+|    iterations            | 49       |
+|    time_elapsed          | 4730     |
+|    total_timesteps       | 401408   |
+---------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.372       |
+|    mean_colour_reward    | 0.885       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.164       |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 50          |
+|    time_elapsed          | 4837        |
+|    total_timesteps       | 409600      |
+| train/                   |             |
+|    approx_kl             | 0.064832315 |
+|    clip_fraction         | 0.646       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -5.62       |
+|    explained_variance    | 0.918       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.15       |
+|    n_updates             | 490         |
+|    policy_gradient_loss  | -0.085      |
+|    value_loss            | 0.0496      |
+------------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.389      |
+|    mean_colour_reward    | 0.854      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.158      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 51         |
+|    time_elapsed          | 4933       |
+|    total_timesteps       | 417792     |
+| train/                   |            |
+|    approx_kl             | 0.06604448 |
+|    clip_fraction         | 0.658      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -5.54      |
+|    explained_variance    | 0.919      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.139     |
+|    n_updates             | 500        |
+|    policy_gradient_loss  | -0.0859    |
+|    value_loss            | 0.0495     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.338      |
+|    mean_colour_reward    | 0.82       |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.15       |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 52         |
+|    time_elapsed          | 5031       |
+|    total_timesteps       | 425984     |
+| train/                   |            |
+|    approx_kl             | 0.06892942 |
+|    clip_fraction         | 0.661      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -5.45      |
+|    explained_variance    | 0.918      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.144     |
+|    n_updates             | 510        |
+|    policy_gradient_loss  | -0.0859    |
+|    value_loss            | 0.0495     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.373      |
+|    mean_colour_reward    | 0.814      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.148      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 53         |
+|    time_elapsed          | 5130       |
+|    total_timesteps       | 434176     |
+| train/                   |            |
+|    approx_kl             | 0.06753577 |
+|    clip_fraction         | 0.662      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -5.35      |
+|    explained_variance    | 0.917      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.15      |
+|    n_updates             | 520        |
+|    policy_gradient_loss  | -0.0867    |
+|    value_loss            | 0.0509     |
+-----------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.488       |
+|    mean_colour_reward    | 0.837       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.155       |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 54          |
+|    time_elapsed          | 5225        |
+|    total_timesteps       | 442368      |
+| train/                   |             |
+|    approx_kl             | 0.069291756 |
+|    clip_fraction         | 0.665       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -5.25       |
+|    explained_variance    | 0.915       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.143      |
+|    n_updates             | 530         |
+|    policy_gradient_loss  | -0.0863     |
+|    value_loss            | 0.0528      |
+------------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.435      |
+|    mean_colour_reward    | 0.869      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.132      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 55         |
+|    time_elapsed          | 5324       |
+|    total_timesteps       | 450560     |
+| train/                   |            |
+|    approx_kl             | 0.07086339 |
+|    clip_fraction         | 0.668      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -5.11      |
+|    explained_variance    | 0.914      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.146     |
+|    n_updates             | 540        |
+|    policy_gradient_loss  | -0.0864    |
+|    value_loss            | 0.0521     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.389      |
+|    mean_colour_reward    | 0.832      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.154      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 56         |
+|    time_elapsed          | 5431       |
+|    total_timesteps       | 458752     |
+| train/                   |            |
+|    approx_kl             | 0.07450254 |
+|    clip_fraction         | 0.665      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -5.02      |
+|    explained_variance    | 0.911      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.141     |
+|    n_updates             | 550        |
+|    policy_gradient_loss  | -0.0858    |
+|    value_loss            | 0.0545     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.513      |
+|    mean_colour_reward    | 0.821      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.153      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 57         |
+|    time_elapsed          | 5524       |
+|    total_timesteps       | 466944     |
+| train/                   |            |
+|    approx_kl             | 0.07375922 |
+|    clip_fraction         | 0.667      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -4.87      |
+|    explained_variance    | 0.914      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.137     |
+|    n_updates             | 560        |
+|    policy_gradient_loss  | -0.0862    |
+|    value_loss            | 0.0546     |
+-----------------------------------------
+----------------------------------------
+| curriculum/              |           |
+|    n_pieces              | 4         |
+|    stage                 | 0         |
+| puzzle/                  |           |
+|    invalid_action_rate   | 0         |
+|    mean_adjacency_reward | 0.541     |
+|    mean_colour_reward    | 0.851     |
+|    mean_completion       | 0.64      |
+|    mean_final_similarity | 0.113     |
+| time/                    |           |
+|    fps                   | 84        |
+|    iterations            | 58        |
+|    time_elapsed          | 5624      |
+|    total_timesteps       | 475136    |
+| train/                   |           |
+|    approx_kl             | 0.0749611 |
+|    clip_fraction         | 0.667     |
+|    clip_range            | 0.15      |
+|    entropy_loss          | -4.74     |
+|    explained_variance    | 0.915     |
+|    learning_rate         | 0.0001    |
+|    loss                  | -0.138    |
+|    n_updates             | 570       |
+|    policy_gradient_loss  | -0.0853   |
+|    value_loss            | 0.0541    |
+----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.514      |
+|    mean_colour_reward    | 0.857      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.137      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 59         |
+|    time_elapsed          | 5723       |
+|    total_timesteps       | 483328     |
+| train/                   |            |
+|    approx_kl             | 0.07441978 |
+|    clip_fraction         | 0.663      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -4.57      |
+|    explained_variance    | 0.914      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.134     |
+|    n_updates             | 580        |
+|    policy_gradient_loss  | -0.085     |
+|    value_loss            | 0.054      |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.553      |
+|    mean_colour_reward    | 0.845      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.14       |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 60         |
+|    time_elapsed          | 5817       |
+|    total_timesteps       | 491520     |
+| train/                   |            |
+|    approx_kl             | 0.07190826 |
+|    clip_fraction         | 0.659      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -4.41      |
+|    explained_variance    | 0.92       |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.129     |
+|    n_updates             | 590        |
+|    policy_gradient_loss  | -0.0841    |
+|    value_loss            | 0.0511     |
+-----------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.553       |
+|    mean_colour_reward    | 0.831       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.16        |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 61          |
+|    time_elapsed          | 5919        |
+|    total_timesteps       | 499712      |
+| train/                   |             |
+|    approx_kl             | 0.073886305 |
+|    clip_fraction         | 0.653       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -4.28       |
+|    explained_variance    | 0.923       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.133      |
+|    n_updates             | 600         |
+|    policy_gradient_loss  | -0.0836     |
+|    value_loss            | 0.0492      |
+------------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.498      |
+|    mean_colour_reward    | 0.869      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.192      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 62         |
+|    time_elapsed          | 6028       |
+|    total_timesteps       | 507904     |
+| train/                   |            |
+|    approx_kl             | 0.07161906 |
+|    clip_fraction         | 0.648      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -4.09      |
+|    explained_variance    | 0.924      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.12      |
+|    n_updates             | 610        |
+|    policy_gradient_loss  | -0.0829    |
+|    value_loss            | 0.0517     |
+-----------------------------------------
+----------------------------------------
+| curriculum/              |           |
+|    n_pieces              | 4         |
+|    stage                 | 0         |
+| puzzle/                  |           |
+|    invalid_action_rate   | 0         |
+|    mean_adjacency_reward | 0.582     |
+|    mean_colour_reward    | 0.9       |
+|    mean_completion       | 0.64      |
+|    mean_final_similarity | 0.17      |
+| time/                    |           |
+|    fps                   | 84        |
+|    iterations            | 63        |
+|    time_elapsed          | 6125      |
+|    total_timesteps       | 516096    |
+| train/                   |           |
+|    approx_kl             | 0.0712758 |
+|    clip_fraction         | 0.638     |
+|    clip_range            | 0.15      |
+|    entropy_loss          | -3.97     |
+|    explained_variance    | 0.931     |
+|    learning_rate         | 0.0001    |
+|    loss                  | -0.131    |
+|    n_updates             | 620       |
+|    policy_gradient_loss  | -0.0815   |
+|    value_loss            | 0.0482    |
+----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.6        |
+|    mean_colour_reward    | 0.836      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.179      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 64         |
+|    time_elapsed          | 6223       |
+|    total_timesteps       | 524288     |
+| train/                   |            |
+|    approx_kl             | 0.07148023 |
+|    clip_fraction         | 0.641      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -3.87      |
+|    explained_variance    | 0.929      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.126     |
+|    n_updates             | 630        |
+|    policy_gradient_loss  | -0.0807    |
+|    value_loss            | 0.0486     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.618      |
+|    mean_colour_reward    | 0.839      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.124      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 65         |
+|    time_elapsed          | 6333       |
+|    total_timesteps       | 532480     |
+| train/                   |            |
+|    approx_kl             | 0.07175654 |
+|    clip_fraction         | 0.634      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -3.72      |
+|    explained_variance    | 0.934      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.132     |
+|    n_updates             | 640        |
+|    policy_gradient_loss  | -0.08      |
+|    value_loss            | 0.0454     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.598      |
+|    mean_colour_reward    | 0.834      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.173      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 66         |
+|    time_elapsed          | 6433       |
+|    total_timesteps       | 540672     |
+| train/                   |            |
+|    approx_kl             | 0.07194285 |
+|    clip_fraction         | 0.624      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -3.64      |
+|    explained_variance    | 0.942      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.13      |
+|    n_updates             | 650        |
+|    policy_gradient_loss  | -0.0789    |
+|    value_loss            | 0.041      |
+-----------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.63        |
+|    mean_colour_reward    | 0.896       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.166       |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 67          |
+|    time_elapsed          | 6531        |
+|    total_timesteps       | 548864      |
+| train/                   |             |
+|    approx_kl             | 0.073501036 |
+|    clip_fraction         | 0.634       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -3.56       |
+|    explained_variance    | 0.941       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.13       |
+|    n_updates             | 660         |
+|    policy_gradient_loss  | -0.0785     |
+|    value_loss            | 0.0416      |
+------------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.643      |
+|    mean_colour_reward    | 0.833      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.158      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 68         |
+|    time_elapsed          | 6625       |
+|    total_timesteps       | 557056     |
+| train/                   |            |
+|    approx_kl             | 0.07508212 |
+|    clip_fraction         | 0.633      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -3.5       |
+|    explained_variance    | 0.943      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.123     |
+|    n_updates             | 670        |
+|    policy_gradient_loss  | -0.0787    |
+|    value_loss            | 0.0401     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.609      |
+|    mean_colour_reward    | 0.798      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.15       |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 69         |
+|    time_elapsed          | 6725       |
+|    total_timesteps       | 565248     |
+| train/                   |            |
+|    approx_kl             | 0.07561986 |
+|    clip_fraction         | 0.633      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -3.42      |
+|    explained_variance    | 0.941      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.118     |
+|    n_updates             | 680        |
+|    policy_gradient_loss  | -0.0784    |
+|    value_loss            | 0.0414     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.64       |
+|    mean_colour_reward    | 0.869      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.127      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 70         |
+|    time_elapsed          | 6818       |
+|    total_timesteps       | 573440     |
+| train/                   |            |
+|    approx_kl             | 0.07500969 |
+|    clip_fraction         | 0.628      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -3.35      |
+|    explained_variance    | 0.943      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.133     |
+|    n_updates             | 690        |
+|    policy_gradient_loss  | -0.0773    |
+|    value_loss            | 0.0392     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.617      |
+|    mean_colour_reward    | 0.845      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.117      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 71         |
+|    time_elapsed          | 6907       |
+|    total_timesteps       | 581632     |
+| train/                   |            |
+|    approx_kl             | 0.07900393 |
+|    clip_fraction         | 0.634      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -3.32      |
+|    explained_variance    | 0.943      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.112     |
+|    n_updates             | 700        |
+|    policy_gradient_loss  | -0.0774    |
+|    value_loss            | 0.0401     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.646      |
+|    mean_colour_reward    | 0.858      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.16       |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 72         |
+|    time_elapsed          | 7002       |
+|    total_timesteps       | 589824     |
+| train/                   |            |
+|    approx_kl             | 0.07642489 |
+|    clip_fraction         | 0.632      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -3.26      |
+|    explained_variance    | 0.946      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.117     |
+|    n_updates             | 710        |
+|    policy_gradient_loss  | -0.0776    |
+|    value_loss            | 0.0389     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.602      |
+|    mean_colour_reward    | 0.843      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.136      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 73         |
+|    time_elapsed          | 7101       |
+|    total_timesteps       | 598016     |
+| train/                   |            |
+|    approx_kl             | 0.07882092 |
+|    clip_fraction         | 0.635      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -3.22      |
+|    explained_variance    | 0.944      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.128     |
+|    n_updates             | 720        |
+|    policy_gradient_loss  | -0.0768    |
+|    value_loss            | 0.0382     |
+-----------------------------------------
+Eval num_timesteps=600000, episode_reward=2.85 +/- 0.13
+Episode length: 4.00 +/- 0.00
+----------------------------------------
+| eval/                   |            |
+|    mean_ep_length       | 4          |
+|    mean_reward          | 2.85       |
+| time/                   |            |
+|    total_timesteps      | 600000     |
+| train/                  |            |
+|    approx_kl            | 0.08121122 |
+|    clip_fraction        | 0.64       |
+|    clip_range           | 0.15       |
+|    entropy_loss         | -3.22      |
+|    explained_variance   | 0.949      |
+|    learning_rate        | 0.0001     |
+|    loss                 | -0.125     |
+|    n_updates            | 730        |
+|    policy_gradient_loss | -0.0776    |
+|    value_loss           | 0.0354     |
+----------------------------------------
+New best mean reward!
+---------------------------------------
+| curriculum/              |          |
+|    n_pieces              | 4        |
+|    stage                 | 0        |
+| puzzle/                  |          |
+|    invalid_action_rate   | 0        |
+|    mean_adjacency_reward | 0.68     |
+|    mean_colour_reward    | 0.887    |
+|    mean_completion       | 0.64     |
+|    mean_final_similarity | 0.184    |
+| time/                    |          |
+|    fps                   | 84       |
+|    iterations            | 74       |
+|    time_elapsed          | 7193     |
+|    total_timesteps       | 606208   |
+---------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.641      |
+|    mean_colour_reward    | 0.902      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.145      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 75         |
+|    time_elapsed          | 7292       |
+|    total_timesteps       | 614400     |
+| train/                   |            |
+|    approx_kl             | 0.08315834 |
+|    clip_fraction         | 0.635      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -3.15      |
+|    explained_variance    | 0.946      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.123     |
+|    n_updates             | 740        |
+|    policy_gradient_loss  | -0.0768    |
+|    value_loss            | 0.0375     |
+-----------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.666       |
+|    mean_colour_reward    | 0.876       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.146       |
+| time/                    |             |
+|    fps                   | 84          |
+|    iterations            | 76          |
+|    time_elapsed          | 7406        |
+|    total_timesteps       | 622592      |
+| train/                   |             |
+|    approx_kl             | 0.081695534 |
+|    clip_fraction         | 0.638       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -3.11       |
+|    explained_variance    | 0.947       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.118      |
+|    n_updates             | 750         |
+|    policy_gradient_loss  | -0.0767     |
+|    value_loss            | 0.0367      |
+------------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.662      |
+|    mean_colour_reward    | 0.894      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.0946     |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 77         |
+|    time_elapsed          | 7505       |
+|    total_timesteps       | 630784     |
+| train/                   |            |
+|    approx_kl             | 0.08691039 |
+|    clip_fraction         | 0.646      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -3.07      |
+|    explained_variance    | 0.945      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.118     |
+|    n_updates             | 760        |
+|    policy_gradient_loss  | -0.0775    |
+|    value_loss            | 0.0373     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.638      |
+|    mean_colour_reward    | 0.816      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.151      |
+| time/                    |            |
+|    fps                   | 84         |
+|    iterations            | 78         |
+|    time_elapsed          | 7604       |
+|    total_timesteps       | 638976     |
+| train/                   |            |
+|    approx_kl             | 0.08735862 |
+|    clip_fraction         | 0.646      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -3.02      |
+|    explained_variance    | 0.947      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.128     |
+|    n_updates             | 770        |
+|    policy_gradient_loss  | -0.0762    |
+|    value_loss            | 0.0375     |
+-----------------------------------------
+------------------------------------------
+| curriculum/              |             |
+|    n_pieces              | 4           |
+|    stage                 | 0           |
+| puzzle/                  |             |
+|    invalid_action_rate   | 0           |
+|    mean_adjacency_reward | 0.713       |
+|    mean_colour_reward    | 0.872       |
+|    mean_completion       | 0.64        |
+|    mean_final_similarity | 0.114       |
+| time/                    |             |
+|    fps                   | 83          |
+|    iterations            | 79          |
+|    time_elapsed          | 7717        |
+|    total_timesteps       | 647168      |
+| train/                   |             |
+|    approx_kl             | 0.090984344 |
+|    clip_fraction         | 0.654       |
+|    clip_range            | 0.15        |
+|    entropy_loss          | -2.94       |
+|    explained_variance    | 0.949       |
+|    learning_rate         | 0.0001      |
+|    loss                  | -0.12       |
+|    n_updates             | 780         |
+|    policy_gradient_loss  | -0.0778     |
+|    value_loss            | 0.0368      |
+------------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.651      |
+|    mean_colour_reward    | 0.912      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.177      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 80         |
+|    time_elapsed          | 7830       |
+|    total_timesteps       | 655360     |
+| train/                   |            |
+|    approx_kl             | 0.08807635 |
+|    clip_fraction         | 0.646      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.89      |
+|    explained_variance    | 0.951      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.104     |
+|    n_updates             | 790        |
+|    policy_gradient_loss  | -0.0758    |
+|    value_loss            | 0.0345     |
+-----------------------------------------
+----------------------------------------
+| curriculum/              |           |
+|    n_pieces              | 4         |
+|    stage                 | 0         |
+| puzzle/                  |           |
+|    invalid_action_rate   | 0         |
+|    mean_adjacency_reward | 0.665     |
+|    mean_colour_reward    | 0.888     |
+|    mean_completion       | 0.64      |
+|    mean_final_similarity | 0.133     |
+| time/                    |           |
+|    fps                   | 83        |
+|    iterations            | 81        |
+|    time_elapsed          | 7934      |
+|    total_timesteps       | 663552    |
+| train/                   |           |
+|    approx_kl             | 0.0940498 |
+|    clip_fraction         | 0.644     |
+|    clip_range            | 0.15      |
+|    entropy_loss          | -2.86     |
+|    explained_variance    | 0.951     |
+|    learning_rate         | 0.0001    |
+|    loss                  | -0.118    |
+|    n_updates             | 800       |
+|    policy_gradient_loss  | -0.0767   |
+|    value_loss            | 0.0345    |
+----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.638      |
+|    mean_colour_reward    | 0.887      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.202      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 82         |
+|    time_elapsed          | 8038       |
+|    total_timesteps       | 671744     |
+| train/                   |            |
+|    approx_kl             | 0.09774274 |
+|    clip_fraction         | 0.653      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.85      |
+|    explained_variance    | 0.949      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.128     |
+|    n_updates             | 810        |
+|    policy_gradient_loss  | -0.0769    |
+|    value_loss            | 0.0347     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.623      |
+|    mean_colour_reward    | 0.876      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.164      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 83         |
+|    time_elapsed          | 8138       |
+|    total_timesteps       | 679936     |
+| train/                   |            |
+|    approx_kl             | 0.09758221 |
+|    clip_fraction         | 0.646      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.76      |
+|    explained_variance    | 0.949      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.121     |
+|    n_updates             | 820        |
+|    policy_gradient_loss  | -0.0767    |
+|    value_loss            | 0.0358     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.713      |
+|    mean_colour_reward    | 0.82       |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.094      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 84         |
+|    time_elapsed          | 8236       |
+|    total_timesteps       | 688128     |
+| train/                   |            |
+|    approx_kl             | 0.09825102 |
+|    clip_fraction         | 0.653      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.72      |
+|    explained_variance    | 0.952      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.112     |
+|    n_updates             | 830        |
+|    policy_gradient_loss  | -0.0763    |
+|    value_loss            | 0.0332     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.595      |
+|    mean_colour_reward    | 0.847      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.122      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 85         |
+|    time_elapsed          | 8335       |
+|    total_timesteps       | 696320     |
+| train/                   |            |
+|    approx_kl             | 0.10064913 |
+|    clip_fraction         | 0.65       |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.69      |
+|    explained_variance    | 0.951      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.11      |
+|    n_updates             | 840        |
+|    policy_gradient_loss  | -0.076     |
+|    value_loss            | 0.0337     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.627      |
+|    mean_colour_reward    | 0.853      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.154      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 86         |
+|    time_elapsed          | 8437       |
+|    total_timesteps       | 704512     |
+| train/                   |            |
+|    approx_kl             | 0.10381952 |
+|    clip_fraction         | 0.657      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.63      |
+|    explained_variance    | 0.948      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.111     |
+|    n_updates             | 850        |
+|    policy_gradient_loss  | -0.0755    |
+|    value_loss            | 0.0356     |
+-----------------------------------------
+----------------------------------------
+| curriculum/              |           |
+|    n_pieces              | 4         |
+|    stage                 | 0         |
+| puzzle/                  |           |
+|    invalid_action_rate   | 0         |
+|    mean_adjacency_reward | 0.659     |
+|    mean_colour_reward    | 0.872     |
+|    mean_completion       | 0.64      |
+|    mean_final_similarity | 0.17      |
+| time/                    |           |
+|    fps                   | 83        |
+|    iterations            | 87        |
+|    time_elapsed          | 8537      |
+|    total_timesteps       | 712704    |
+| train/                   |           |
+|    approx_kl             | 0.1030068 |
+|    clip_fraction         | 0.651     |
+|    clip_range            | 0.15      |
+|    entropy_loss          | -2.59     |
+|    explained_variance    | 0.95      |
+|    learning_rate         | 0.0001    |
+|    loss                  | -0.13     |
+|    n_updates             | 860       |
+|    policy_gradient_loss  | -0.0753   |
+|    value_loss            | 0.0347    |
+----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.663      |
+|    mean_colour_reward    | 0.901      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.146      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 88         |
+|    time_elapsed          | 8643       |
+|    total_timesteps       | 720896     |
+| train/                   |            |
+|    approx_kl             | 0.10338576 |
+|    clip_fraction         | 0.651      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.56      |
+|    explained_variance    | 0.952      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.109     |
+|    n_updates             | 870        |
+|    policy_gradient_loss  | -0.0744    |
+|    value_loss            | 0.0345     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.568      |
+|    mean_colour_reward    | 0.815      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.177      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 89         |
+|    time_elapsed          | 8752       |
+|    total_timesteps       | 729088     |
+| train/                   |            |
+|    approx_kl             | 0.10534548 |
+|    clip_fraction         | 0.651      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.51      |
+|    explained_variance    | 0.95       |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.126     |
+|    n_updates             | 880        |
+|    policy_gradient_loss  | -0.075     |
+|    value_loss            | 0.0346     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.632      |
+|    mean_colour_reward    | 0.892      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.151      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 90         |
+|    time_elapsed          | 8856       |
+|    total_timesteps       | 737280     |
+| train/                   |            |
+|    approx_kl             | 0.10787061 |
+|    clip_fraction         | 0.654      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.49      |
+|    explained_variance    | 0.952      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.0986    |
+|    n_updates             | 890        |
+|    policy_gradient_loss  | -0.0753    |
+|    value_loss            | 0.0329     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.657      |
+|    mean_colour_reward    | 0.877      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.125      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 91         |
+|    time_elapsed          | 8965       |
+|    total_timesteps       | 745472     |
+| train/                   |            |
+|    approx_kl             | 0.11199558 |
+|    clip_fraction         | 0.655      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.43      |
+|    explained_variance    | 0.95       |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.122     |
+|    n_updates             | 900        |
+|    policy_gradient_loss  | -0.0756    |
+|    value_loss            | 0.0344     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.677      |
+|    mean_colour_reward    | 0.912      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.146      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 92         |
+|    time_elapsed          | 9065       |
+|    total_timesteps       | 753664     |
+| train/                   |            |
+|    approx_kl             | 0.11184683 |
+|    clip_fraction         | 0.65       |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.4       |
+|    explained_variance    | 0.955      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.121     |
+|    n_updates             | 910        |
+|    policy_gradient_loss  | -0.0746    |
+|    value_loss            | 0.0314     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.653      |
+|    mean_colour_reward    | 0.877      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.14       |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 93         |
+|    time_elapsed          | 9167       |
+|    total_timesteps       | 761856     |
+| train/                   |            |
+|    approx_kl             | 0.11759438 |
+|    clip_fraction         | 0.655      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.37      |
+|    explained_variance    | 0.954      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.121     |
+|    n_updates             | 920        |
+|    policy_gradient_loss  | -0.0737    |
+|    value_loss            | 0.0319     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.657      |
+|    mean_colour_reward    | 0.863      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.162      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 94         |
+|    time_elapsed          | 9258       |
+|    total_timesteps       | 770048     |
+| train/                   |            |
+|    approx_kl             | 0.11318136 |
+|    clip_fraction         | 0.65       |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.33      |
+|    explained_variance    | 0.954      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.131     |
+|    n_updates             | 930        |
+|    policy_gradient_loss  | -0.0741    |
+|    value_loss            | 0.0313     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.707      |
+|    mean_colour_reward    | 0.855      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.148      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 95         |
+|    time_elapsed          | 9360       |
+|    total_timesteps       | 778240     |
+| train/                   |            |
+|    approx_kl             | 0.11950348 |
+|    clip_fraction         | 0.657      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.29      |
+|    explained_variance    | 0.953      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.104     |
+|    n_updates             | 940        |
+|    policy_gradient_loss  | -0.0731    |
+|    value_loss            | 0.032      |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.689      |
+|    mean_colour_reward    | 0.859      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.177      |
+| time/                    |            |
+|    fps                   | 83         |
+|    iterations            | 96         |
+|    time_elapsed          | 9464       |
+|    total_timesteps       | 786432     |
+| train/                   |            |
+|    approx_kl             | 0.12161465 |
+|    clip_fraction         | 0.647      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.25      |
+|    explained_variance    | 0.953      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.123     |
+|    n_updates             | 950        |
+|    policy_gradient_loss  | -0.0725    |
+|    value_loss            | 0.0321     |
+-----------------------------------------
+----------------------------------------
+| curriculum/              |           |
+|    n_pieces              | 4         |
+|    stage                 | 0         |
+| puzzle/                  |           |
+|    invalid_action_rate   | 0         |
+|    mean_adjacency_reward | 0.673     |
+|    mean_colour_reward    | 0.883     |
+|    mean_completion       | 0.64      |
+|    mean_final_similarity | 0.164     |
+| time/                    |           |
+|    fps                   | 83        |
+|    iterations            | 97        |
+|    time_elapsed          | 9561      |
+|    total_timesteps       | 794624    |
+| train/                   |           |
+|    approx_kl             | 0.1258879 |
+|    clip_fraction         | 0.653     |
+|    clip_range            | 0.15      |
+|    entropy_loss          | -2.24     |
+|    explained_variance    | 0.953     |
+|    learning_rate         | 0.0001    |
+|    loss                  | -0.0991   |
+|    n_updates             | 960       |
+|    policy_gradient_loss  | -0.073    |
+|    value_loss            | 0.0317    |
+----------------------------------------
+Eval num_timesteps=800000, episode_reward=2.90 +/- 0.13
+Episode length: 4.00 +/- 0.00
+----------------------------------------
+| eval/                   |            |
+|    mean_ep_length       | 4          |
+|    mean_reward          | 2.9        |
+| time/                   |            |
+|    total_timesteps      | 800000     |
+| train/                  |            |
+|    approx_kl            | 0.12528247 |
+|    clip_fraction        | 0.654      |
+|    clip_range           | 0.15       |
+|    entropy_loss         | -2.24      |
+|    explained_variance   | 0.954      |
+|    learning_rate        | 0.0001     |
+|    loss                 | -0.117     |
+|    n_updates            | 970        |
+|    policy_gradient_loss | -0.0717    |
+|    value_loss           | 0.0312     |
+----------------------------------------
+New best mean reward!
+---------------------------------------
+| curriculum/              |          |
+|    n_pieces              | 4        |
+|    stage                 | 0        |
+| puzzle/                  |          |
+|    invalid_action_rate   | 0        |
+|    mean_adjacency_reward | 0.641    |
+|    mean_colour_reward    | 0.852    |
+|    mean_completion       | 0.64     |
+|    mean_final_similarity | 0.161    |
+| time/                    |          |
+|    fps                   | 82       |
+|    iterations            | 98       |
+|    time_elapsed          | 9676     |
+|    total_timesteps       | 802816   |
+---------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.601      |
+|    mean_colour_reward    | 0.808      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.154      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 99         |
+|    time_elapsed          | 9796       |
+|    total_timesteps       | 811008     |
+| train/                   |            |
+|    approx_kl             | 0.12801974 |
+|    clip_fraction         | 0.652      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.22      |
+|    explained_variance    | 0.957      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.122     |
+|    n_updates             | 980        |
+|    policy_gradient_loss  | -0.0724    |
+|    value_loss            | 0.0293     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.682      |
+|    mean_colour_reward    | 0.86       |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.178      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 100        |
+|    time_elapsed          | 9892       |
+|    total_timesteps       | 819200     |
+| train/                   |            |
+|    approx_kl             | 0.12994477 |
+|    clip_fraction         | 0.653      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.19      |
+|    explained_variance    | 0.956      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.111     |
+|    n_updates             | 990        |
+|    policy_gradient_loss  | -0.0719    |
+|    value_loss            | 0.0304     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.639      |
+|    mean_colour_reward    | 0.846      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.156      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 101        |
+|    time_elapsed          | 9993       |
+|    total_timesteps       | 827392     |
+| train/                   |            |
+|    approx_kl             | 0.12919152 |
+|    clip_fraction         | 0.653      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.16      |
+|    explained_variance    | 0.959      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.112     |
+|    n_updates             | 1000       |
+|    policy_gradient_loss  | -0.0734    |
+|    value_loss            | 0.0286     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.641      |
+|    mean_colour_reward    | 0.866      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.175      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 102        |
+|    time_elapsed          | 10101      |
+|    total_timesteps       | 835584     |
+| train/                   |            |
+|    approx_kl             | 0.14563486 |
+|    clip_fraction         | 0.653      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.15      |
+|    explained_variance    | 0.958      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.111     |
+|    n_updates             | 1010       |
+|    policy_gradient_loss  | -0.0722    |
+|    value_loss            | 0.0296     |
+-----------------------------------------
+----------------------------------------
+| curriculum/              |           |
+|    n_pieces              | 4         |
+|    stage                 | 0         |
+| puzzle/                  |           |
+|    invalid_action_rate   | 0         |
+|    mean_adjacency_reward | 0.655     |
+|    mean_colour_reward    | 0.882     |
+|    mean_completion       | 0.64      |
+|    mean_final_similarity | 0.121     |
+| time/                    |           |
+|    fps                   | 82        |
+|    iterations            | 103       |
+|    time_elapsed          | 10198     |
+|    total_timesteps       | 843776    |
+| train/                   |           |
+|    approx_kl             | 0.1410661 |
+|    clip_fraction         | 0.655     |
+|    clip_range            | 0.15      |
+|    entropy_loss          | -2.13     |
+|    explained_variance    | 0.954     |
+|    learning_rate         | 0.0001    |
+|    loss                  | -0.108    |
+|    n_updates             | 1020      |
+|    policy_gradient_loss  | -0.0722   |
+|    value_loss            | 0.0306    |
+----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.716      |
+|    mean_colour_reward    | 0.86       |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.126      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 104        |
+|    time_elapsed          | 10299      |
+|    total_timesteps       | 851968     |
+| train/                   |            |
+|    approx_kl             | 0.14443117 |
+|    clip_fraction         | 0.66       |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.14      |
+|    explained_variance    | 0.955      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.119     |
+|    n_updates             | 1030       |
+|    policy_gradient_loss  | -0.0719    |
+|    value_loss            | 0.0312     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.679      |
+|    mean_colour_reward    | 0.89       |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.148      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 105        |
+|    time_elapsed          | 10390      |
+|    total_timesteps       | 860160     |
+| train/                   |            |
+|    approx_kl             | 0.14431435 |
+|    clip_fraction         | 0.651      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.11      |
+|    explained_variance    | 0.955      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.102     |
+|    n_updates             | 1040       |
+|    policy_gradient_loss  | -0.0709    |
+|    value_loss            | 0.0294     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.644      |
+|    mean_colour_reward    | 0.855      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.15       |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 106        |
+|    time_elapsed          | 10496      |
+|    total_timesteps       | 868352     |
+| train/                   |            |
+|    approx_kl             | 0.14888641 |
+|    clip_fraction         | 0.659      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2.08      |
+|    explained_variance    | 0.957      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.105     |
+|    n_updates             | 1050       |
+|    policy_gradient_loss  | -0.0713    |
+|    value_loss            | 0.0295     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.738      |
+|    mean_colour_reward    | 0.873      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.154      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 107        |
+|    time_elapsed          | 10598      |
+|    total_timesteps       | 876544     |
+| train/                   |            |
+|    approx_kl             | 0.15389869 |
+|    clip_fraction         | 0.647      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2         |
+|    explained_variance    | 0.956      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.111     |
+|    n_updates             | 1060       |
+|    policy_gradient_loss  | -0.0717    |
+|    value_loss            | 0.0295     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.649      |
+|    mean_colour_reward    | 0.855      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.187      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 108        |
+|    time_elapsed          | 10704      |
+|    total_timesteps       | 884736     |
+| train/                   |            |
+|    approx_kl             | 0.15480997 |
+|    clip_fraction         | 0.641      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -2         |
+|    explained_variance    | 0.96       |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.118     |
+|    n_updates             | 1070       |
+|    policy_gradient_loss  | -0.0692    |
+|    value_loss            | 0.0276     |
+-----------------------------------------
+---------------------------------------
+| curriculum/              |          |
+|    n_pieces              | 4        |
+|    stage                 | 0        |
+| puzzle/                  |          |
+|    invalid_action_rate   | 0        |
+|    mean_adjacency_reward | 0.668    |
+|    mean_colour_reward    | 0.821    |
+|    mean_completion       | 0.64     |
+|    mean_final_similarity | 0.167    |
+| time/                    |          |
+|    fps                   | 82       |
+|    iterations            | 109      |
+|    time_elapsed          | 10801    |
+|    total_timesteps       | 892928   |
+| train/                   |          |
+|    approx_kl             | 0.157755 |
+|    clip_fraction         | 0.645    |
+|    clip_range            | 0.15     |
+|    entropy_loss          | -1.97    |
+|    explained_variance    | 0.957    |
+|    learning_rate         | 0.0001   |
+|    loss                  | -0.128   |
+|    n_updates             | 1080     |
+|    policy_gradient_loss  | -0.0701  |
+|    value_loss            | 0.0293   |
+---------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.675      |
+|    mean_colour_reward    | 0.763      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.146      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 110        |
+|    time_elapsed          | 10910      |
+|    total_timesteps       | 901120     |
+| train/                   |            |
+|    approx_kl             | 0.15831286 |
+|    clip_fraction         | 0.648      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -1.99      |
+|    explained_variance    | 0.957      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.104     |
+|    n_updates             | 1090       |
+|    policy_gradient_loss  | -0.0691    |
+|    value_loss            | 0.0282     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.684      |
+|    mean_colour_reward    | 0.827      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.167      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 111        |
+|    time_elapsed          | 11008      |
+|    total_timesteps       | 909312     |
+| train/                   |            |
+|    approx_kl             | 0.15636246 |
+|    clip_fraction         | 0.651      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -1.97      |
+|    explained_variance    | 0.957      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.0999    |
+|    n_updates             | 1100       |
+|    policy_gradient_loss  | -0.0695    |
+|    value_loss            | 0.0284     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.629      |
+|    mean_colour_reward    | 0.875      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.16       |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 112        |
+|    time_elapsed          | 11112      |
+|    total_timesteps       | 917504     |
+| train/                   |            |
+|    approx_kl             | 0.16531217 |
+|    clip_fraction         | 0.65       |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -1.95      |
+|    explained_variance    | 0.957      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.0981    |
+|    n_updates             | 1110       |
+|    policy_gradient_loss  | -0.0697    |
+|    value_loss            | 0.0279     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.671      |
+|    mean_colour_reward    | 0.9        |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.154      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 113        |
+|    time_elapsed          | 11203      |
+|    total_timesteps       | 925696     |
+| train/                   |            |
+|    approx_kl             | 0.16247806 |
+|    clip_fraction         | 0.647      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -1.92      |
+|    explained_variance    | 0.958      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.106     |
+|    n_updates             | 1120       |
+|    policy_gradient_loss  | -0.0695    |
+|    value_loss            | 0.0274     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.675      |
+|    mean_colour_reward    | 0.844      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.177      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 114        |
+|    time_elapsed          | 11299      |
+|    total_timesteps       | 933888     |
+| train/                   |            |
+|    approx_kl             | 0.16803578 |
+|    clip_fraction         | 0.65       |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -1.93      |
+|    explained_variance    | 0.958      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.103     |
+|    n_updates             | 1130       |
+|    policy_gradient_loss  | -0.0683    |
+|    value_loss            | 0.0278     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.637      |
+|    mean_colour_reward    | 0.866      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.153      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 115        |
+|    time_elapsed          | 11403      |
+|    total_timesteps       | 942080     |
+| train/                   |            |
+|    approx_kl             | 0.17258438 |
+|    clip_fraction         | 0.65       |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -1.92      |
+|    explained_variance    | 0.957      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.106     |
+|    n_updates             | 1140       |
+|    policy_gradient_loss  | -0.0683    |
+|    value_loss            | 0.0283     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.693      |
+|    mean_colour_reward    | 0.906      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.128      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 116        |
+|    time_elapsed          | 11490      |
+|    total_timesteps       | 950272     |
+| train/                   |            |
+|    approx_kl             | 0.17300297 |
+|    clip_fraction         | 0.653      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -1.94      |
+|    explained_variance    | 0.959      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.103     |
+|    n_updates             | 1150       |
+|    policy_gradient_loss  | -0.0695    |
+|    value_loss            | 0.0265     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.668      |
+|    mean_colour_reward    | 0.88       |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.168      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 117        |
+|    time_elapsed          | 11623      |
+|    total_timesteps       | 958464     |
+| train/                   |            |
+|    approx_kl             | 0.18272251 |
+|    clip_fraction         | 0.655      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -1.94      |
+|    explained_variance    | 0.958      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.115     |
+|    n_updates             | 1160       |
+|    policy_gradient_loss  | -0.0693    |
+|    value_loss            | 0.027      |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.732      |
+|    mean_colour_reward    | 0.884      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.104      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 118        |
+|    time_elapsed          | 11728      |
+|    total_timesteps       | 966656     |
+| train/                   |            |
+|    approx_kl             | 0.18752666 |
+|    clip_fraction         | 0.651      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -1.87      |
+|    explained_variance    | 0.955      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.0855    |
+|    n_updates             | 1170       |
+|    policy_gradient_loss  | -0.0689    |
+|    value_loss            | 0.0291     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.63       |
+|    mean_colour_reward    | 0.846      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.146      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 119        |
+|    time_elapsed          | 11831      |
+|    total_timesteps       | 974848     |
+| train/                   |            |
+|    approx_kl             | 0.19110587 |
+|    clip_fraction         | 0.651      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -1.83      |
+|    explained_variance    | 0.958      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.104     |
+|    n_updates             | 1180       |
+|    policy_gradient_loss  | -0.0697    |
+|    value_loss            | 0.0274     |
+-----------------------------------------
+----------------------------------------
+| curriculum/              |           |
+|    n_pieces              | 4         |
+|    stage                 | 0         |
+| puzzle/                  |           |
+|    invalid_action_rate   | 0         |
+|    mean_adjacency_reward | 0.691     |
+|    mean_colour_reward    | 0.807     |
+|    mean_completion       | 0.64      |
+|    mean_final_similarity | 0.166     |
+| time/                    |           |
+|    fps                   | 82        |
+|    iterations            | 120       |
+|    time_elapsed          | 11929     |
+|    total_timesteps       | 983040    |
+| train/                   |           |
+|    approx_kl             | 0.1908721 |
+|    clip_fraction         | 0.644     |
+|    clip_range            | 0.15      |
+|    entropy_loss          | -1.79     |
+|    explained_variance    | 0.96      |
+|    learning_rate         | 0.0001    |
+|    loss                  | -0.099    |
+|    n_updates             | 1190      |
+|    policy_gradient_loss  | -0.0681   |
+|    value_loss            | 0.0257    |
+----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.699      |
+|    mean_colour_reward    | 0.823      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.121      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 121        |
+|    time_elapsed          | 12041      |
+|    total_timesteps       | 991232     |
+| train/                   |            |
+|    approx_kl             | 0.18579027 |
+|    clip_fraction         | 0.643      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -1.78      |
+|    explained_variance    | 0.958      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.104     |
+|    n_updates             | 1200       |
+|    policy_gradient_loss  | -0.067     |
+|    value_loss            | 0.0266     |
+-----------------------------------------
+-----------------------------------------
+| curriculum/              |            |
+|    n_pieces              | 4          |
+|    stage                 | 0          |
+| puzzle/                  |            |
+|    invalid_action_rate   | 0          |
+|    mean_adjacency_reward | 0.7        |
+|    mean_colour_reward    | 0.843      |
+|    mean_completion       | 0.64       |
+|    mean_final_similarity | 0.108      |
+| time/                    |            |
+|    fps                   | 82         |
+|    iterations            | 122        |
+|    time_elapsed          | 12133      |
+|    total_timesteps       | 999424     |
+| train/                   |            |
+|    approx_kl             | 0.18132812 |
+|    clip_fraction         | 0.643      |
+|    clip_range            | 0.15       |
+|    entropy_loss          | -1.75      |
+|    explained_variance    | 0.959      |
+|    learning_rate         | 0.0001     |
+|    loss                  | -0.105     |
+|    n_updates             | 1210       |
+|    policy_gradient_loss  | -0.0671    |
+|    value_loss            | 0.0271     |
+-----------------------------------------
+Eval num_timesteps=1000000, episode_reward=2.97 +/- 0.12
+Episode length: 4.00 +/- 0.00
+----------------------------------------
+| eval/                   |            |
+|    mean_ep_length       | 4          |
+|    mean_reward          | 2.97       |
+| time/                   |            |
+|    total_timesteps      | 1000000    |
+| train/                  |            |
+|    approx_kl            | 0.18758628 |
+|    clip_fraction        | 0.645      |
+|    clip_range           | 0.15       |
+|    entropy_loss         | -1.75      |
+|    explained_variance   | 0.961      |
+|    learning_rate        | 0.0001     |
+|    loss                 | -0.0932    |
+|    n_updates            | 1220       |
+|    policy_gradient_loss | -0.0682    |
+|    value_loss           | 0.0262     |
+----------------------------------------
+New best mean reward!
+---------------------------------------
+| curriculum/              |          |
+|    n_pieces              | 4        |
+|    stage                 | 0        |
+| puzzle/                  |          |
+|    invalid_action_rate   | 0        |
+|    mean_adjacency_reward | 0.636    |
+|    mean_colour_reward    | 0.851    |
+|    mean_completion       | 0.64     |
+|    mean_final_similarity | 0.173    |
+| time/                    |          |
+|    fps                   | 82       |
+|    iterations            | 123      |
+|    time_elapsed          | 12243    |
+|    total_timesteps       | 1007616  |
+---------------------------------------
+ 100% ━━━━━━━━━━━━━━━━━━━━ 1,007,616/1,000,000  [ 3:22:50 < 0:00:00 , 102 it/s ]
+Done.

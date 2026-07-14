@@ -131,13 +131,18 @@ def cut_image_simple(image_path, n_pieces, seed=None):
             cx = (x1 + x2) // 2
             cy = (y1 + y2) // 2
 
+            grid_gx = c * 8 // cols
+            grid_gy = r * 8 // rows
             pieces.append({
-                "id":     piece_id,
-                "image":  piece_img,
-                "mask":   piece_mask,
-                "center": (cx, cy),
-                "bbox":   (x1, y1, x2-x1, y2-y1),
-                "placed": False,
+                "id":       piece_id,
+                "image":    piece_img,
+                "mask":     piece_mask,
+                "center":   (cx, cy),
+                "bbox":     (x1, y1, x2-x1, y2-y1),
+                "gx":       grid_gx,
+                "gy":       grid_gy,
+                "true_rot": 0,
+                "placed":   False,
             })
             piece_id += 1
 

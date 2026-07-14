@@ -1,0 +1,4 @@
+  File "<stdin>", line 1
+    echo "Eval PID: $!"
+         ^^^^^^^^^^^^^^
+SyntaxError: invalid syntax

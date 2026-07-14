@@ -69,14 +69,14 @@ PROMOTION_THRESHOLD = {
 }
 
 PPO_KWARGS = dict(
-    learning_rate  = 1e-4,   # EXPERIMENT 1: reduced from 3e-4
-    n_steps        = 2048,   # unchanged
-    batch_size     = 64,     # unchanged
-    n_epochs       = 10,     # unchanged
+    learning_rate  = 1e-4,   # kept from Exp 1 (proven better)
+    n_steps        = 2048,
+    batch_size     = 64,
+    n_epochs       = 10,
     gamma          = 0.99,
     gae_lambda     = 0.95,
-    clip_range     = 0.2,    # unchanged
-    ent_coef       = 0.01,   # unchanged
+    clip_range     = 0.15,   # EXPERIMENT 2: reduced from 0.2
+    ent_coef       = 0.01,
     vf_coef        = 0.5,
     max_grad_norm  = 0.5,
     verbose        = 1,
@@ -190,10 +190,18 @@ class PuzzleMetricsCallback(BaseCallback):
                 self.invalid_count += 1
             if "adj_reward" in info:
                 self.ep_adj_rewards.append(info["adj_reward"])
+            if "colour_reward" in info:
+                if not hasattr(self, "ep_colour_rewards"):
+                    self.ep_colour_rewards = []
+                self.ep_colour_rewards.append(info["colour_reward"])
             if "placed" in info and "total" in info and info["total"] > 0:
                 self.ep_completions.append(
                     info["placed"] / info["total"]
                 )
+            if "final_pixel_similarity" in info:
+                if not hasattr(self, "ep_final_sims"):
+                    self.ep_final_sims = []
+                self.ep_final_sims.append(info["final_pixel_similarity"])
         return True
 
     def _on_rollout_end(self):
@@ -214,6 +222,16 @@ class PuzzleMetricsCallback(BaseCallback):
             self.logger.record(
                 "puzzle/mean_completion",
                 np.mean(self.ep_completions[-50:])
+            )
+        if hasattr(self, "ep_colour_rewards") and self.ep_colour_rewards:
+            self.logger.record(
+                "puzzle/mean_colour_reward",
+                np.mean(self.ep_colour_rewards[-50:])
+            )
+        if hasattr(self, "ep_final_sims") and self.ep_final_sims:
+            self.logger.record(
+                "puzzle/mean_final_similarity",
+                np.mean(self.ep_final_sims[-50:])
             )
 
         self.logger.record("curriculum/n_pieces", self.n_pieces)

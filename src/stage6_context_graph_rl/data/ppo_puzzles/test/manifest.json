@@ -1,0 +1,154 @@
+{
+  "split": "test",
+  "num_sources": 5,
+  "num_puzzles": 20,
+  "source_images": [
+    "WhatsApp_Image_2026-07-01_at_10.51.48.jpg",
+    "IMG_2626_1.jpg",
+    "IMG_2675.jpg",
+    "WhatsApp_Image_2026-06-28_at_02.26.38.jpg",
+    "IMG_2516.jpg"
+  ],
+  "puzzles": [
+    {
+      "puzzle": "puzzle_000",
+      "source_image": "WhatsApp_Image_2026-07-01_at_10.51.48.jpg",
+      "seed": 30000,
+      "num_pieces": 12,
+      "num_true_edges": 24
+    },
+    {
+      "puzzle": "puzzle_001",
+      "source_image": "WhatsApp_Image_2026-07-01_at_10.51.48.jpg",
+      "seed": 30001,
+      "num_pieces": 12,
+      "num_true_edges": 25
+    },
+    {
+      "puzzle": "puzzle_002",
+      "source_image": "WhatsApp_Image_2026-07-01_at_10.51.48.jpg",
+      "seed": 30002,
+      "num_pieces": 12,
+      "num_true_edges": 22
+    },
+    {
+      "puzzle": "puzzle_003",
+      "source_image": "WhatsApp_Image_2026-07-01_at_10.51.48.jpg",
+      "seed": 30003,
+      "num_pieces": 12,
+      "num_true_edges": 22
+    },
+    {
+      "puzzle": "puzzle_004",
+      "source_image": "IMG_2626_1.jpg",
+      "seed": 30004,
+      "num_pieces": 12,
+      "num_true_edges": 22
+    },
+    {
+      "puzzle": "puzzle_005",
+      "source_image": "IMG_2626_1.jpg",
+      "seed": 30005,
+      "num_pieces": 12,
+      "num_true_edges": 23
+    },
+    {
+      "puzzle": "puzzle_006",
+      "source_image": "IMG_2626_1.jpg",
+      "seed": 30006,
+      "num_pieces": 12,
+      "num_true_edges": 26
+    },
+    {
+      "puzzle": "puzzle_007",
+      "source_image": "IMG_2626_1.jpg",
+      "seed": 30007,
+      "num_pieces": 12,
+      "num_true_edges": 22
+    },
+    {
+      "puzzle": "puzzle_008",
+      "source_image": "IMG_2675.jpg",
+      "seed": 30008,
+      "num_pieces": 12,
+      "num_true_edges": 24
+    },
+    {
+      "puzzle": "puzzle_009",
+      "source_image": "IMG_2675.jpg",
+      "seed": 30009,
+      "num_pieces": 12,
+      "num_true_edges": 23
+    },
+    {
+      "puzzle": "puzzle_010",
+      "source_image": "IMG_2675.jpg",
+      "seed": 30010,
+      "num_pieces": 12,
+      "num_true_edges": 25
+    },
+    {
+      "puzzle": "puzzle_011",
+      "source_image": "IMG_2675.jpg",
+      "seed": 30011,
+      "num_pieces": 12,
+      "num_true_edges": 26
+    },
+    {
+      "puzzle": "puzzle_012",
+      "source_image": "WhatsApp_Image_2026-06-28_at_02.26.38.jpg",
+      "seed": 30012,
+      "num_pieces": 12,
+      "num_true_edges": 26
+    },
+    {
+      "puzzle": "puzzle_013",
+      "source_image": "WhatsApp_Image_2026-06-28_at_02.26.38.jpg",
+      "seed": 30013,
+      "num_pieces": 12,
+      "num_true_edges": 23
+    },
+    {
+      "puzzle": "puzzle_014",
+      "source_image": "WhatsApp_Image_2026-06-28_at_02.26.38.jpg",
+      "seed": 30014,
+      "num_pieces": 12,
+      "num_true_edges": 24
+    },
+    {
+      "puzzle": "puzzle_015",
+      "source_image": "WhatsApp_Image_2026-06-28_at_02.26.38.jpg",
+      "seed": 30015,
+      "num_pieces": 12,
+      "num_true_edges": 27
+    },
+    {
+      "puzzle": "puzzle_016",
+      "source_image": "IMG_2516.jpg",
+      "seed": 30016,
+      "num_pieces": 12,
+      "num_true_edges": 24
+    },
+    {
+      "puzzle": "puzzle_017",
+      "source_image": "IMG_2516.jpg",
+      "seed": 30017,
+      "num_pieces": 12,
+      "num_true_edges": 24
+    },
+    {
+      "puzzle": "puzzle_018",
+      "source_image": "IMG_2516.jpg",
+      "seed": 30018,
+      "num_pieces": 12,
+      "num_true_edges": 25
+    },
+    {
+      "puzzle": "puzzle_019",
+      "source_image": "IMG_2516.jpg",
+      "seed": 30019,
+      "num_pieces": 12,
+      "num_true_edges": 23
+    }
+  ]
+}

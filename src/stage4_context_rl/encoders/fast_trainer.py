@@ -38,12 +38,30 @@ class PreCutDataset(torch.utils.data.Dataset):
         ref_img = d["ref_img"]      # (256,256,3)
         pieces  = d["pieces"]       # (N,64,64,3)
 
-        # Random rotation augmentation per piece
+        # Realistic augmentation per piece
         aug_pieces = []
         for p in pieces:
             if self.augment:
+                # Random rotation
                 angle = random.choice([0,45,90,135,180,225,270,315])
                 p = rotate_np(p, angle)
+                # Random brightness (simulate lighting)
+                brightness = random.uniform(0.7, 1.3)
+                p = np.clip(p.astype(np.float32) * brightness, 0, 255).astype(np.uint8)
+                # Random noise (simulate camera)
+                if random.random() > 0.5:
+                    noise = np.random.normal(0, 10, p.shape).astype(np.float32)
+                    p = np.clip(p.astype(np.float32) + noise, 0, 255).astype(np.uint8)
+                # Random colour jitter
+                if random.random() > 0.5:
+                    for ch in range(3):
+                        shift = random.randint(-15, 15)
+                        p[:,:,ch] = np.clip(p[:,:,ch].astype(np.int16) + shift, 0, 255).astype(np.uint8)
+                # Random grey border (simulate shadows)
+                if random.random() > 0.5:
+                    bw = random.randint(2, 6)
+                    p[:bw,:] = 180; p[-bw:,:] = 180
+                    p[:,:bw] = 180; p[:,-bw:] = 180
             aug_pieces.append(p)
 
         ref_t    = torch.from_numpy(ref_img).permute(2,0,1).float() / 255.0

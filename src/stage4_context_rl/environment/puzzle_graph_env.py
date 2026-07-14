@@ -242,6 +242,7 @@ class PuzzleGraphEnv(gym.Env):
         n_pieces=4,
         img_size=256,
         device="cpu",
+        use_context=True,
     ):
         super().__init__()
         self.image_dir     = image_dir
@@ -249,6 +250,7 @@ class PuzzleGraphEnv(gym.Env):
         self.n_pieces      = n_pieces
         self.img_size      = img_size
         self.device        = device
+        self.use_context   = use_context
 
         exts = ["*.jpg","*.jpeg","*.png","*.JPG","*.JPEG","*.PNG"]
         self.image_paths = []
@@ -343,6 +345,8 @@ class PuzzleGraphEnv(gym.Env):
             Z_global, piece_ctx, piece_emb = self.context_model(pieces_batch)
 
         self.Z_global   = Z_global.squeeze(0).cpu().numpy()   # (256,)
+        if not self.use_context:
+            self.Z_global = np.zeros_like(self.Z_global)
         self.piece_ctx  = piece_ctx.squeeze(0).cpu().numpy()  # (N, 256)
         self.piece_embs = piece_emb.squeeze(0).cpu().numpy()  # (N, 256)
 
@@ -498,11 +502,25 @@ class PuzzleGraphEnv(gym.Env):
         self.placed_ids.add(piece_idx)
         progress = self.graph.n_placed / len(self.pieces)
 
-        # Combined step reward
+        # Position accuracy reward — how close to correct cell?
+        true_gx = piece.get("gx", -1)
+        true_gy = piece.get("gy", -1)
+        if true_gx >= 0:
+            cell_dist = abs(gx - true_gx) + abs(gy - true_gy)
+            max_dist  = GRID_SIZE * 2  # maximum possible Manhattan distance
+            position_reward = 1.0 - (cell_dist / max_dist)
+            # Bonus for exact correct placement
+            if cell_dist == 0:
+                position_reward += 0.5
+        else:
+            position_reward = 0.0
+
+        # Combined step reward — position signal dominates
         reward = (
-            0.4 * adj_reward
-            + 0.3 * colour_reward
-            + 0.3 * (progress - prev_n/len(self.pieces))
+            0.3 * position_reward
+            + 0.3 * adj_reward
+            + 0.2 * colour_reward
+            + 0.2 * (progress - prev_n/len(self.pieces))
         )
 
         terminated = len(self.placed_ids) >= len(self.pieces)
@@ -520,7 +538,13 @@ class PuzzleGraphEnv(gym.Env):
             "progress":      progress,
             "placed":        len(self.placed_ids),
             "total":         len(self.pieces),
-            "gx": gx, "gy": gy, "rot": angle,
+            "piece_id":  piece_idx,
+            "pred_gx":   gx,
+            "pred_gy":   gy,
+            "pred_rot":  rot_bin,
+            "true_gx":   self.pieces[piece_idx].get("gx", -1),
+            "true_gy":   self.pieces[piece_idx].get("gy", -1),
+            "true_rot":  self.pieces[piece_idx].get("true_rot", 0),
         })
 
         obs = self._build_obs(piece_idx)
