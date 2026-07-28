@@ -15,6 +15,7 @@ from candidate_generator import CutCandidateGenerator
 def compute_auc(labels, scores):
     try:
         from sklearn.metrics import roc_auc_score
+
         return float(roc_auc_score(labels, scores))
     except ImportError:
         pos = scores[labels == 1]
@@ -77,11 +78,7 @@ def evaluate_mode(puzzle_dir, scoring_mode):
 
     true_in_top_t = labels[ranked[:number_true]].sum()
 
-    precision_at_t = (
-        true_in_top_t / number_true
-        if number_true > 0
-        else 0.0
-    )
+    precision_at_t = true_in_top_t / number_true if number_true > 0 else 0.0
 
     positive_scores = scores[labels == 1]
     negative_scores = scores[labels == 0]
@@ -123,8 +120,7 @@ def main():
     puzzle_dirs = sorted(
         puzzle_dir
         for puzzle_dir in test_dir.iterdir()
-        if puzzle_dir.is_dir()
-        and (puzzle_dir / "metadata.json").exists()
+        if puzzle_dir.is_dir() and (puzzle_dir / "metadata.json").exists()
     )
 
     for puzzle_dir in puzzle_dirs:
@@ -134,12 +130,8 @@ def main():
             result = evaluate_mode(puzzle_dir, mode)
 
             per_mode[mode]["aucs"].append(result["auc"])
-            per_mode[mode]["precision_at_t"].append(
-                result["precision_at_t"]
-            )
-            per_mode[mode]["separations"].append(
-                result["separation"]
-            )
+            per_mode[mode]["precision_at_t"].append(result["precision_at_t"])
+            per_mode[mode]["separations"].append(result["separation"])
             per_mode[mode]["scores"].append(result["scores"])
             per_mode[mode]["labels"].append(result["labels"])
 
@@ -154,13 +146,7 @@ def main():
     print("=" * 70)
     print("BBOX ABLATION — AGGREGATE")
     print("=" * 70)
-    print(
-        f"{'Mode':<15} "
-        f"{'AUC':>8} "
-        f"{'P@T':>8} "
-        f"{'Sep':>10} "
-        f"{'Per-puzzle AUC':>20}"
-    )
+    print(f"{'Mode':<15} {'AUC':>8} {'P@T':>8} {'Sep':>10} {'Per-puzzle AUC':>20}")
     print("-" * 70)
 
     for mode in modes:
@@ -168,12 +154,8 @@ def main():
         all_labels = np.concatenate(per_mode[mode]["labels"])
 
         aggregate_auc = compute_auc(all_labels, all_scores)
-        mean_precision = np.mean(
-            per_mode[mode]["precision_at_t"]
-        )
-        mean_separation = np.mean(
-            per_mode[mode]["separations"]
-        )
+        mean_precision = np.mean(per_mode[mode]["precision_at_t"])
+        mean_separation = np.mean(per_mode[mode]["separations"])
         mean_auc = np.mean(per_mode[mode]["aucs"])
         std_auc = np.std(per_mode[mode]["aucs"])
 

@@ -33,8 +33,12 @@ def source_group(metadata: dict[str, Any], puzzle_dir: Path) -> str:
     metadata should contain source_image/source_image_path/original_image.
     """
     keys = (
-        "source_image", "source_image_path", "original_image",
-        "original_image_path", "image_path", "source_path",
+        "source_image",
+        "source_image_path",
+        "original_image",
+        "original_image_path",
+        "image_path",
+        "source_path",
     )
     for key in keys:
         value = metadata.get(key)
@@ -123,7 +127,9 @@ def build_pair_dataset(model, embeddings, z_global, piece_ids, true_edges):
     for i in range(len(piece_ids)):
         for j in range(i + 1, len(piece_ids)):
             features.append(
-                model.build_pair_features(embeddings[i], embeddings[j], z_global).squeeze(0)
+                model.build_pair_features(
+                    embeddings[i], embeddings[j], z_global
+                ).squeeze(0)
             )
             labels.append(float((piece_ids[i], piece_ids[j]) in true_edges))
     if not features:
@@ -134,12 +140,16 @@ def build_pair_dataset(model, embeddings, z_global, piece_ids, true_edges):
 def auc_score(labels: np.ndarray, scores: np.ndarray) -> float:
     try:
         from sklearn.metrics import roc_auc_score
+
         return float(roc_auc_score(labels, scores))
     except Exception:
         pos, neg = scores[labels == 1], scores[labels == 0]
         if len(pos) == 0 or len(neg) == 0:
             return 0.5
-        return float(sum((neg < p).sum() + 0.5 * (neg == p).sum() for p in pos) / (len(pos) * len(neg)))
+        return float(
+            sum((neg < p).sum() + 0.5 * (neg == p).sum() for p in pos)
+            / (len(pos) * len(neg))
+        )
 
 
 def split_puzzles(records, val_fraction: float, seed: int):
@@ -149,12 +159,16 @@ def split_puzzles(records, val_fraction: float, seed: int):
         groups.setdefault(record["group"], []).append(record)
     group_names = list(groups)
     random.Random(seed).shuffle(group_names)
-    n_val = max(1, round(len(group_names) * val_fraction)) if len(group_names) > 1 else 0
+    n_val = (
+        max(1, round(len(group_names) * val_fraction)) if len(group_names) > 1 else 0
+    )
     val_groups = set(group_names[:n_val])
     train = [r for r in records if r["group"] not in val_groups]
     val = [r for r in records if r["group"] in val_groups]
     if not train or not val:
-        raise RuntimeError("Need at least two puzzle/source groups for a train/validation split.")
+        raise RuntimeError(
+            "Need at least two puzzle/source groups for a train/validation split."
+        )
     return train, val
 
 
@@ -165,19 +179,21 @@ def concatenate(records):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument(
-    "--train_dir",
-    default="data/ppo_puzzles/train",
-)
+        "--train_dir",
+        default="data/ppo_puzzles/train",
+    )
     parser.add_argument("--save", default="models/visual_context_model.pt")
     parser.add_argument("--epochs", type=int, default=150)
     parser.add_argument("--lr", type=float, default=1e-3)
     parser.add_argument("--batch_size", type=int, default=256)
     parser.add_argument(
-    "--val_dir",
-    default="data/ppo_puzzles/validation",
-)
+        "--val_dir",
+        default="data/ppo_puzzles/validation",
+    )
     parser.add_argument("--seed", type=int, default=42)
-    parser.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
+    parser.add_argument(
+        "--device", default="cuda" if torch.cuda.is_available() else "cpu"
+    )
     args = parser.parse_args()
 
     torch.manual_seed(args.seed)
@@ -251,13 +267,9 @@ def main():
                 )
 
             except Exception as exc:
-                print(
-                    f"WARNING: skipped "
-                    f"{split_name}/{puzzle_dir.name}: {exc}"
-                )
+                print(f"WARNING: skipped {split_name}/{puzzle_dir.name}: {exc}")
 
         return records
-
 
     train_records = load_records(train_dir, "train")
     val_records = load_records(val_dir, "validation")
@@ -322,8 +334,12 @@ def main():
     pos_weight = torch.tensor([(len(y_train) - train_pos) / max(train_pos, 1.0)])
     criterion = nn.BCEWithLogitsLoss(pos_weight=pos_weight)
     optimizer = torch.optim.Adam(model.head.parameters(), lr=args.lr, weight_decay=1e-4)
-    scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(optimizer, mode="min", patience=20, factor=0.5)
-    loader = DataLoader(TensorDataset(X_train, y_train), batch_size=args.batch_size, shuffle=True)
+    scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(
+        optimizer, mode="min", patience=20, factor=0.5
+    )
+    loader = DataLoader(
+        TensorDataset(X_train, y_train), batch_size=args.batch_size, shuffle=True
+    )
 
     best_loss, best_state = float("inf"), None
     for epoch in range(1, args.epochs + 1):
@@ -353,7 +369,9 @@ def main():
             best_loss = val_loss
             best_state = copy.deepcopy(model.head.state_dict())
         if epoch <= 5 or epoch % 10 == 0 or epoch == args.epochs:
-            print(f"Epoch {epoch:3d} train={total/len(X_train):.4f} val={val_loss:.4f} AUC={auc:.4f} P={precision:.3f} R={recall:.3f}")
+            print(
+                f"Epoch {epoch:3d} train={total / len(X_train):.4f} val={val_loss:.4f} AUC={auc:.4f} P={precision:.3f} R={recall:.3f}"
+            )
 
     model.head.load_state_dict(best_state)
     save_path.parent.mkdir(parents=True, exist_ok=True)

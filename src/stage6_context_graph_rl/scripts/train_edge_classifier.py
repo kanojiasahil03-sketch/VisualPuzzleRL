@@ -163,6 +163,7 @@ def compute_auc(labels: np.ndarray, scores: np.ndarray) -> float:
     """
     try:
         from sklearn.metrics import roc_auc_score
+
         return float(roc_auc_score(labels, scores))
     except Exception:
         pass
@@ -202,7 +203,9 @@ def print_ranking_metrics(scores: np.ndarray, labels: np.ndarray, name: str):
         precision = tp / k
         recall = tp / max(total_pos, 1)
 
-        print(f"  {k:>4}  {precision:>8.3f}  {recall:>8.3f}  {int(tp):>4}/{int(total_pos):>4}")
+        print(
+            f"  {k:>4}  {precision:>8.3f}  {recall:>8.3f}  {int(tp):>4}/{int(total_pos):>4}"
+        )
 
     auc = compute_auc(labels, scores)
     print(f"  AUC: {auc:.4f}")
@@ -379,8 +382,7 @@ def train(args):
         if val_loss < best_val_loss:
             best_val_loss = val_loss
             best_state = {
-                k: v.detach().cpu().clone()
-                for k, v in model.state_dict().items()
+                k: v.detach().cpu().clone() for k, v in model.state_dict().items()
             }
 
     if best_state is not None:

@@ -130,7 +130,7 @@ def derive_true_edges(full_masks):
     for i, a in enumerate(ids):
         dilated_a = dilate_8(full_masks[a], radius=1)
 
-        for b in ids[i + 1:]:
+        for b in ids[i + 1 :]:
             touch = np.logical_and(dilated_a, full_masks[b]).sum()
 
             if touch > 0:
@@ -288,10 +288,8 @@ def split_source_images(images, seed=42):
         num_val_sources = max(2, total // 5)
 
     test_images = images[:num_test_sources]
-    val_images = images[
-        num_test_sources:num_test_sources + num_val_sources
-    ]
-    train_images = images[num_test_sources + num_val_sources:]
+    val_images = images[num_test_sources : num_test_sources + num_val_sources]
+    train_images = images[num_test_sources + num_val_sources :]
 
     if not train_images:
         raise RuntimeError("No training source images remain after split")

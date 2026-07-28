@@ -1,4 +1,16 @@
+# Python cache
 __pycache__/
-*.pyc
-*.pyo
-.DS_Store
+*.py[cod]
+
+# Generated datasets
+src/stage6_context_graph_rl/data/real_image_test/
+
+# Trained models and checkpoints
+src/stage6_context_graph_rl/models/
+*.pt
+*.pth
+*.zip
+
+# Generated results
+src/stage6_context_graph_rl/results/
+src/stage6_context_graph_rl/scripts/test.py

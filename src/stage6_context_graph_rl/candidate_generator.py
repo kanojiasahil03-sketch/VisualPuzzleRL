@@ -37,11 +37,15 @@ class CutCandidateGenerator:
     - metadata labels
     """
 
-    def __init__(self, puzzle_dir: str, top_k: int = 66, seed: int = 42, scoring_mode: str = "with_bbox",):
+    def __init__(
+        self,
+        puzzle_dir: str,
+        top_k: int = 66,
+        seed: int = 42,
+        scoring_mode: str = "with_bbox",
+    ):
         if scoring_mode not in {"with_bbox", "no_bbox"}:
-            raise ValueError(
-                "scoring_mode must be 'with_bbox' or 'no_bbox'"
-            )
+            raise ValueError("scoring_mode must be 'with_bbox' or 'no_bbox'")
 
         self.scoring_mode = scoring_mode
         self.puzzle_dir = Path(puzzle_dir)
@@ -126,7 +130,7 @@ class CutCandidateGenerator:
 
     def _colour_similarity(self, c1, c2):
         diff = np.linalg.norm(c1 - c2)
-        max_diff = np.sqrt(3 * (255.0 ** 2))
+        max_diff = np.sqrt(3 * (255.0**2))
         return float(1.0 - min(diff / max_diff, 1.0))
 
     def _ratio_similarity(self, a, b):
@@ -135,7 +139,7 @@ class CutCandidateGenerator:
         if large <= 0:
             return 0.0
         return float(small / large)
-    
+
     def _bbox_adjacency_score(self, bbox1, bbox2):
         """
         Measures whether two piece bounding boxes are spatially close in the
@@ -163,7 +167,7 @@ class CutCandidateGenerator:
         else:
             gap_y = 0
 
-        gap = (gap_x ** 2 + gap_y ** 2) ** 0.5
+        gap = (gap_x**2 + gap_y**2) ** 0.5
 
         # Convert distance to score.
         # Nearby boxes get high score, far boxes get low score.
@@ -180,14 +184,23 @@ class CutCandidateGenerator:
         geometry_score = 0.5 * area_score + 0.5 * perimeter_score
         context_score = 0.5 * texture_score + 0.5 * geometry_score
 
-        scores = [
-            bbox_score,
-            boundary_score,
-            colour_score,
-            texture_score,
-            context_score,
-            geometry_score,
-        ]
+        if self.scoring_mode == "no_bbox":
+            scores = [
+                boundary_score,
+                colour_score,
+                texture_score,
+                context_score,
+                geometry_score,
+            ]
+        else:
+            scores = [
+                bbox_score,
+                boundary_score,
+                colour_score,
+                texture_score,
+                context_score,
+                geometry_score,
+            ]
 
         final_score_with_bbox = (
             0.25 * bbox_score
@@ -230,6 +243,7 @@ class CutCandidateGenerator:
             final_score=float(final_score),
             uncertainty=float(uncertainty),
         )
+
     def generate_candidates(self):
         candidates = []
         candidate_id = 0
@@ -238,7 +252,7 @@ class CutCandidateGenerator:
         ids = sorted(piece_by_id.keys())
 
         for i, a in enumerate(ids):
-            for b in ids[i + 1:]:
+            for b in ids[i + 1 :]:
                 p1 = piece_by_id[a]
                 p2 = piece_by_id[b]
                 candidates.append(self._make_candidate(candidate_id, p1, p2))
