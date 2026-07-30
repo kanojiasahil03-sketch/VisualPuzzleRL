@@ -1,0 +1,14 @@
+Truth-Free Backtracking Selected Edges
+=======================================================
+
+01. Piece 005 <-> Piece 011 | probability=0.800572 | uncertainty=0.199428 | CORRECT
+02. Piece 000 <-> Piece 006 | probability=0.793632 | uncertainty=0.206368 | CORRECT
+03. Piece 001 <-> Piece 011 | probability=0.775340 | uncertainty=0.224660 | CORRECT
+04. Piece 001 <-> Piece 006 | probability=0.756945 | uncertainty=0.243055 | CORRECT
+05. Piece 006 <-> Piece 009 | probability=0.721520 | uncertainty=0.278480 | CORRECT
+06. Piece 002 <-> Piece 006 | probability=0.719629 | uncertainty=0.280371 | WRONG
+07. Piece 008 <-> Piece 009 | probability=0.703002 | uncertainty=0.296998 | CORRECT
+08. Piece 001 <-> Piece 003 | probability=0.686411 | uncertainty=0.313589 | CORRECT
+09. Piece 004 <-> Piece 011 | probability=0.685699 | uncertainty=0.314301 | CORRECT
+10. Piece 009 <-> Piece 010 | probability=0.642972 | uncertainty=0.357028 | CORRECT
+11. Piece 006 <-> Piece 007 | probability=0.620590 | uncertainty=0.379410 | WRONG

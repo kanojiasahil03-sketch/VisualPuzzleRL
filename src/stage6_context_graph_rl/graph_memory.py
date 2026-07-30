@@ -1,3 +1,4 @@
+import copy
 from dataclasses import dataclass, field
 from typing import Dict, List, Tuple, Optional
 
@@ -41,7 +42,7 @@ class GraphEdge:
     dx: float
     dy: float
     confidence: float
-    status: str = "tentative"   # tentative / confirmed / rejected
+    status: str = "tentative"  # tentative / confirmed / rejected
 
 
 class GraphMemory:
@@ -65,12 +66,10 @@ class GraphMemory:
     def is_duplicate_edge(self, candidate: CandidateConnection) -> bool:
         for edge in self.edges:
             same_forward = (
-                edge.piece_a == candidate.piece_a and
-                edge.piece_b == candidate.piece_b
+                edge.piece_a == candidate.piece_a and edge.piece_b == candidate.piece_b
             )
             same_backward = (
-                edge.piece_a == candidate.piece_b and
-                edge.piece_b == candidate.piece_a
+                edge.piece_a == candidate.piece_b and edge.piece_b == candidate.piece_a
             )
             if same_forward or same_backward:
                 return True
@@ -124,7 +123,7 @@ class GraphMemory:
             dx=candidate.dx,
             dy=candidate.dy,
             confidence=candidate.final_score,
-            status="tentative"
+            status="tentative",
         )
 
         self.edges.append(edge)
@@ -133,12 +132,10 @@ class GraphMemory:
         self.nodes[candidate.piece_b].placed = True
 
         self.nodes[candidate.piece_a].confidence = max(
-            self.nodes[candidate.piece_a].confidence,
-            candidate.final_score
+            self.nodes[candidate.piece_a].confidence, candidate.final_score
         )
         self.nodes[candidate.piece_b].confidence = max(
-            self.nodes[candidate.piece_b].confidence,
-            candidate.final_score
+            self.nodes[candidate.piece_b].confidence, candidate.final_score
         )
 
     def reject_candidate(self, candidate: CandidateConnection):
@@ -156,7 +153,10 @@ class GraphMemory:
         num_placed = len([n for n in self.nodes.values() if n.placed])
 
         if num_edges > 0:
-            avg_conf = sum(e.confidence for e in self.edges if e.status != "rejected") / num_edges
+            avg_conf = (
+                sum(e.confidence for e in self.edges if e.status != "rejected")
+                / num_edges
+            )
         else:
             avg_conf = 0.0
 
@@ -165,8 +165,9 @@ class GraphMemory:
             num_edges / max(self.num_pieces - 1, 1),
             num_confirmed / max(num_edges, 1),
             num_tentative / max(num_edges, 1),
-            avg_conf
+            avg_conf,
         ]
+
     def degree(self, piece_id: int) -> int:
         count = 0
 
@@ -178,7 +179,6 @@ class GraphMemory:
                 count += 1
 
         return count
-
 
     def connected_components(self):
         parent = {pid: pid for pid in self.nodes.keys()}
@@ -210,7 +210,6 @@ class GraphMemory:
 
         return list(components.values())
 
-
     def same_component(self, piece_a: int, piece_b: int) -> bool:
         components = self.connected_components()
 
@@ -219,6 +218,93 @@ class GraphMemory:
                 return True
 
         return False
+
+    def snapshot(self) -> dict:
+        # """ Return an independent copy of the mutable graph state.
+
+        # Used by truth-free search so a tentative edge can be undone
+        # without accessing ground-truth adjacency.
+        # """
+        return {
+            "nodes": copy.deepcopy(self.nodes),
+            "edges": copy.deepcopy(self.edges),
+            "rejected_candidates": copy.deepcopy(self.rejected_candidates),
+        }
+
+    def restore(self, state: dict) -> None:
+        """
+        Restore a graph state previously returned by snapshot().
+        """
+        required_keys = {"nodes", "edges", "rejected_candidates"}
+
+        if not required_keys.issubset(state):
+            missing = required_keys.difference(state)
+            raise ValueError(f"Invalid graph snapshot. Missing keys: {missing}")
+
+        self.nodes = copy.deepcopy(state["nodes"])
+        self.edges = copy.deepcopy(state["edges"])
+        self.rejected_candidates = copy.deepcopy(state["rejected_candidates"])
+
+    def active_edges(self) -> List[GraphEdge]:
+        """
+        Return all tentative or confirmed edges.
+        """
+        return [edge for edge in self.edges if edge.status != "rejected"]
+
+    def get_component(self, piece_id: int) -> List[int]:
+        """
+        Return the connected component containing piece_id.
+        """
+        if piece_id not in self.nodes:
+            raise ValueError(f"Unknown piece_id: {piece_id}")
+
+        for component in self.connected_components():
+            if piece_id in component:
+                return component
+
+        return [piece_id]
+
+    def component_count(self) -> int:
+        return len(self.connected_components())
+
+    def largest_component_size(self) -> int:
+        components = self.connected_components()
+
+        if not components:
+            return 0
+
+        return max(len(component) for component in components)
+
+    def remove_last_edge(self) -> Optional[GraphEdge]:
+        """
+        Remove and return the most recently added edge.
+
+        Node placement and confidence values are recalculated afterward.
+        Snapshot/restore remains the preferred rollback method.
+        """
+        if not self.edges:
+            return None
+
+        removed_edge = self.edges.pop()
+        self._recalculate_nodes()
+        return removed_edge
+
+    def _recalculate_nodes(self) -> None:
+        """
+        Recalculate node placement and confidence from active graph edges.
+        """
+        for node in self.nodes.values():
+            node.placed = False
+            node.confidence = 0.0
+
+        for edge in self.active_edges():
+            for piece_id in (edge.piece_a, edge.piece_b):
+                self.nodes[piece_id].placed = True
+                self.nodes[piece_id].confidence = max(
+                    self.nodes[piece_id].confidence,
+                    edge.confidence,
+                )
+
     def summary(self):
         print("Graph summary")
         print(f"Pieces: {self.num_pieces}")
@@ -231,4 +317,3 @@ class GraphMemory:
                 f"conf={edge.confidence:.2f} "
                 f"status={edge.status}"
             )
-

@@ -1,0 +1,673 @@
+{
+  "source": "simulated_irregular_cut_generator",
+  "cut_type": "simulated_irregular_non_lock_cut_pieces",
+  "source_image": "before_original.png",
+  "seed": 2026,
+  "image_width": 700,
+  "image_height": 933,
+  "num_pieces": 12,
+  "original_path": "original.png",
+  "pieces": [
+    {
+      "piece_id": 0,
+      "bbox": [
+        0,
+        316,
+        379,
+        631
+      ],
+      "mask_path": "masks/piece_000.bmp",
+      "piece_image_path": "piece_000.png"
+    },
+    {
+      "piece_id": 1,
+      "bbox": [
+        307,
+        473,
+        621,
+        687
+      ],
+      "mask_path": "masks/piece_001.bmp",
+      "piece_image_path": "piece_001.png"
+    },
+    {
+      "piece_id": 2,
+      "bbox": [
+        0,
+        234,
+        307,
+        394
+      ],
+      "mask_path": "masks/piece_002.bmp",
+      "piece_image_path": "piece_002.png"
+    },
+    {
+      "piece_id": 3,
+      "bbox": [
+        488,
+        330,
+        700,
+        582
+      ],
+      "mask_path": "masks/piece_003.bmp",
+      "piece_image_path": "piece_003.png"
+    },
+    {
+      "piece_id": 4,
+      "bbox": [
+        569,
+        554,
+        700,
+        771
+      ],
+      "mask_path": "masks/piece_004.bmp",
+      "piece_image_path": "piece_004.png"
+    },
+    {
+      "piece_id": 5,
+      "bbox": [
+        262,
+        782,
+        700,
+        933
+      ],
+      "mask_path": "masks/piece_005.bmp",
+      "piece_image_path": "piece_005.png"
+    },
+    {
+      "piece_id": 6,
+      "bbox": [
+        340,
+        198,
+        700,
+        496
+      ],
+      "mask_path": "masks/piece_006.bmp",
+      "piece_image_path": "piece_006.png"
+    },
+    {
+      "piece_id": 7,
+      "bbox": [
+        0,
+        504,
+        317,
+        933
+      ],
+      "mask_path": "masks/piece_007.bmp",
+      "piece_image_path": "piece_007.png"
+    },
+    {
+      "piece_id": 8,
+      "bbox": [
+        0,
+        0,
+        252,
+        282
+      ],
+      "mask_path": "masks/piece_008.bmp",
+      "piece_image_path": "piece_008.png"
+    },
+    {
+      "piece_id": 9,
+      "bbox": [
+        236,
+        0,
+        472,
+        345
+      ],
+      "mask_path": "masks/piece_009.bmp",
+      "piece_image_path": "piece_009.png"
+    },
+    {
+      "piece_id": 10,
+      "bbox": [
+        375,
+        0,
+        700,
+        207
+      ],
+      "mask_path": "masks/piece_010.bmp",
+      "piece_image_path": "piece_010.png"
+    },
+    {
+      "piece_id": 11,
+      "bbox": [
+        296,
+        664,
+        700,
+        820
+      ],
+      "mask_path": "masks/piece_011.bmp",
+      "piece_image_path": "piece_011.png"
+    }
+  ],
+  "true_edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      1,
+      11
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      10
+    ]
+  ],
+  "coverage_stats": {
+    "total_pixels": 653100,
+    "covered_pixels": 653100,
+    "missing_pixels": 0,
+    "overlap_pixels": 0,
+    "covered_ratio": 1.0,
+    "missing_ratio": 0.0,
+    "overlap_ratio": 0.0
+  },
+  "notes": {
+    "no_jigsaw_locks": true,
+    "no_tabs_or_holes": true,
+    "no_square_grid_final_claim": true,
+    "true_edges_source": "derived_from_mask_contact_radius_1",
+    "metadata_not_given_to_policy": true,
+    "boundary_contacts_generated_with": "pure_numpy_8_neighbour_contact",
+    "boundary_contacts_policy_input": false,
+    "piece_rotation_fixed": true
+  },
+  "true_boundary_contacts": [
+    {
+      "contact_id": 0,
+      "piece_a": 0,
+      "piece_b": 1,
+      "segment_a": 0,
+      "segment_b": 0,
+      "contact_mask_a": "boundary_contacts/edge_000_001_piece_000.bmp",
+      "contact_mask_b": "boundary_contacts/edge_000_001_piece_001.bmp",
+      "contact_pixels_a": 207,
+      "contact_pixels_b": 208,
+      "contact_pixels": 207,
+      "perimeter_a": 931,
+      "perimeter_b": 771,
+      "contact_ratio": 0.26848249027237353,
+      "is_meaningful_contact": true,
+      "dx_ab": 307,
+      "dy_ab": 157,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 1,
+      "piece_a": 0,
+      "piece_b": 2,
+      "segment_a": 1,
+      "segment_b": 0,
+      "contact_mask_a": "boundary_contacts/edge_000_002_piece_000.bmp",
+      "contact_mask_b": "boundary_contacts/edge_000_002_piece_002.bmp",
+      "contact_pixels_a": 402,
+      "contact_pixels_b": 401,
+      "contact_pixels": 401,
+      "perimeter_a": 931,
+      "perimeter_b": 637,
+      "contact_ratio": 0.6295133437990581,
+      "is_meaningful_contact": true,
+      "dx_ab": 0,
+      "dy_ab": -82,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 2,
+      "piece_a": 0,
+      "piece_b": 6,
+      "segment_a": 2,
+      "segment_b": 0,
+      "contact_mask_a": "boundary_contacts/edge_000_006_piece_000.bmp",
+      "contact_mask_b": "boundary_contacts/edge_000_006_piece_006.bmp",
+      "contact_pixels_a": 191,
+      "contact_pixels_b": 190,
+      "contact_pixels": 190,
+      "perimeter_a": 931,
+      "perimeter_b": 851,
+      "contact_ratio": 0.22326674500587543,
+      "is_meaningful_contact": true,
+      "dx_ab": 340,
+      "dy_ab": -118,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 3,
+      "piece_a": 0,
+      "piece_b": 7,
+      "segment_a": 3,
+      "segment_b": 0,
+      "contact_mask_a": "boundary_contacts/edge_000_007_piece_000.bmp",
+      "contact_mask_b": "boundary_contacts/edge_000_007_piece_007.bmp",
+      "contact_pixels_a": 434,
+      "contact_pixels_b": 434,
+      "contact_pixels": 434,
+      "perimeter_a": 931,
+      "perimeter_b": 608,
+      "contact_ratio": 0.7138157894736842,
+      "is_meaningful_contact": true,
+      "dx_ab": 0,
+      "dy_ab": 188,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 4,
+      "piece_a": 0,
+      "piece_b": 9,
+      "segment_a": 4,
+      "segment_b": 0,
+      "contact_mask_a": "boundary_contacts/edge_000_009_piece_000.bmp",
+      "contact_mask_b": "boundary_contacts/edge_000_009_piece_009.bmp",
+      "contact_pixels_a": 63,
+      "contact_pixels_b": 63,
+      "contact_pixels": 63,
+      "perimeter_a": 931,
+      "perimeter_b": 699,
+      "contact_ratio": 0.09012875536480687,
+      "is_meaningful_contact": true,
+      "dx_ab": 236,
+      "dy_ab": -316,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 5,
+      "piece_a": 1,
+      "piece_b": 3,
+      "segment_a": 1,
+      "segment_b": 0,
+      "contact_mask_a": "boundary_contacts/edge_001_003_piece_001.bmp",
+      "contact_mask_b": "boundary_contacts/edge_001_003_piece_003.bmp",
+      "contact_pixels_a": 243,
+      "contact_pixels_b": 243,
+      "contact_pixels": 243,
+      "perimeter_a": 771,
+      "perimeter_b": 433,
+      "contact_ratio": 0.5612009237875288,
+      "is_meaningful_contact": true,
+      "dx_ab": 181,
+      "dy_ab": -143,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 6,
+      "piece_a": 1,
+      "piece_b": 4,
+      "segment_a": 2,
+      "segment_b": 0,
+      "contact_mask_a": "boundary_contacts/edge_001_004_piece_001.bmp",
+      "contact_mask_b": "boundary_contacts/edge_001_004_piece_004.bmp",
+      "contact_pixels_a": 153,
+      "contact_pixels_b": 153,
+      "contact_pixels": 153,
+      "perimeter_a": 771,
+      "perimeter_b": 314,
+      "contact_ratio": 0.4872611464968153,
+      "is_meaningful_contact": true,
+      "dx_ab": 262,
+      "dy_ab": 81,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 7,
+      "piece_a": 1,
+      "piece_b": 6,
+      "segment_a": 3,
+      "segment_b": 1,
+      "contact_mask_a": "boundary_contacts/edge_001_006_piece_001.bmp",
+      "contact_mask_b": "boundary_contacts/edge_001_006_piece_006.bmp",
+      "contact_pixels_a": 132,
+      "contact_pixels_b": 133,
+      "contact_pixels": 132,
+      "perimeter_a": 771,
+      "perimeter_b": 851,
+      "contact_ratio": 0.17120622568093385,
+      "is_meaningful_contact": true,
+      "dx_ab": 33,
+      "dy_ab": -275,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 8,
+      "piece_a": 1,
+      "piece_b": 7,
+      "segment_a": 4,
+      "segment_b": 1,
+      "contact_mask_a": "boundary_contacts/edge_001_007_piece_001.bmp",
+      "contact_mask_b": "boundary_contacts/edge_001_007_piece_007.bmp",
+      "contact_pixels_a": 44,
+      "contact_pixels_b": 44,
+      "contact_pixels": 44,
+      "perimeter_a": 771,
+      "perimeter_b": 608,
+      "contact_ratio": 0.07236842105263158,
+      "is_meaningful_contact": true,
+      "dx_ab": -307,
+      "dy_ab": 31,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 9,
+      "piece_a": 1,
+      "piece_b": 11,
+      "segment_a": 5,
+      "segment_b": 0,
+      "contact_mask_a": "boundary_contacts/edge_001_011_piece_001.bmp",
+      "contact_mask_b": "boundary_contacts/edge_001_011_piece_011.bmp",
+      "contact_pixels_a": 279,
+      "contact_pixels_b": 280,
+      "contact_pixels": 279,
+      "perimeter_a": 771,
+      "perimeter_b": 939,
+      "contact_ratio": 0.36186770428015563,
+      "is_meaningful_contact": true,
+      "dx_ab": -11,
+      "dy_ab": 191,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 10,
+      "piece_a": 2,
+      "piece_b": 8,
+      "segment_a": 1,
+      "segment_b": 0,
+      "contact_mask_a": "boundary_contacts/edge_002_008_piece_002.bmp",
+      "contact_mask_b": "boundary_contacts/edge_002_008_piece_008.bmp",
+      "contact_pixels_a": 298,
+      "contact_pixels_b": 297,
+      "contact_pixels": 297,
+      "perimeter_a": 637,
+      "perimeter_b": 482,
+      "contact_ratio": 0.6161825726141079,
+      "is_meaningful_contact": true,
+      "dx_ab": 0,
+      "dy_ab": -234,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 11,
+      "piece_a": 2,
+      "piece_b": 9,
+      "segment_a": 2,
+      "segment_b": 1,
+      "contact_mask_a": "boundary_contacts/edge_002_009_piece_002.bmp",
+      "contact_mask_b": "boundary_contacts/edge_002_009_piece_009.bmp",
+      "contact_pixels_a": 140,
+      "contact_pixels_b": 141,
+      "contact_pixels": 140,
+      "perimeter_a": 637,
+      "perimeter_b": 699,
+      "contact_ratio": 0.21978021978021978,
+      "is_meaningful_contact": true,
+      "dx_ab": 236,
+      "dy_ab": -234,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 12,
+      "piece_a": 3,
+      "piece_b": 4,
+      "segment_a": 1,
+      "segment_b": 1,
+      "contact_mask_a": "boundary_contacts/edge_003_004_piece_003.bmp",
+      "contact_mask_b": "boundary_contacts/edge_003_004_piece_004.bmp",
+      "contact_pixels_a": 108,
+      "contact_pixels_b": 107,
+      "contact_pixels": 107,
+      "perimeter_a": 433,
+      "perimeter_b": 314,
+      "contact_ratio": 0.34076433121019106,
+      "is_meaningful_contact": true,
+      "dx_ab": 81,
+      "dy_ab": 224,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 13,
+      "piece_a": 3,
+      "piece_b": 6,
+      "segment_a": 2,
+      "segment_b": 2,
+      "contact_mask_a": "boundary_contacts/edge_003_006_piece_003.bmp",
+      "contact_mask_b": "boundary_contacts/edge_003_006_piece_006.bmp",
+      "contact_pixels_a": 355,
+      "contact_pixels_b": 356,
+      "contact_pixels": 355,
+      "perimeter_a": 433,
+      "perimeter_b": 851,
+      "contact_ratio": 0.8198614318706697,
+      "is_meaningful_contact": true,
+      "dx_ab": -148,
+      "dy_ab": -132,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 14,
+      "piece_a": 4,
+      "piece_b": 11,
+      "segment_a": 2,
+      "segment_b": 1,
+      "contact_mask_a": "boundary_contacts/edge_004_011_piece_004.bmp",
+      "contact_mask_b": "boundary_contacts/edge_004_011_piece_011.bmp",
+      "contact_pixels_a": 219,
+      "contact_pixels_b": 220,
+      "contact_pixels": 219,
+      "perimeter_a": 314,
+      "perimeter_b": 939,
+      "contact_ratio": 0.697452229299363,
+      "is_meaningful_contact": true,
+      "dx_ab": -273,
+      "dy_ab": 110,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 15,
+      "piece_a": 5,
+      "piece_b": 7,
+      "segment_a": 0,
+      "segment_b": 2,
+      "contact_mask_a": "boundary_contacts/edge_005_007_piece_005.bmp",
+      "contact_mask_b": "boundary_contacts/edge_005_007_piece_007.bmp",
+      "contact_pixels_a": 154,
+      "contact_pixels_b": 155,
+      "contact_pixels": 154,
+      "perimeter_a": 528,
+      "perimeter_b": 608,
+      "contact_ratio": 0.2916666666666667,
+      "is_meaningful_contact": true,
+      "dx_ab": -262,
+      "dy_ab": -278,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 16,
+      "piece_a": 5,
+      "piece_b": 11,
+      "segment_a": 1,
+      "segment_b": 2,
+      "contact_mask_a": "boundary_contacts/edge_005_011_piece_005.bmp",
+      "contact_mask_b": "boundary_contacts/edge_005_011_piece_011.bmp",
+      "contact_pixels_a": 563,
+      "contact_pixels_b": 562,
+      "contact_pixels": 562,
+      "perimeter_a": 528,
+      "perimeter_b": 939,
+      "contact_ratio": 1.0643939393939394,
+      "is_meaningful_contact": true,
+      "dx_ab": 34,
+      "dy_ab": -118,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 17,
+      "piece_a": 6,
+      "piece_b": 9,
+      "segment_a": 3,
+      "segment_b": 2,
+      "contact_mask_a": "boundary_contacts/edge_006_009_piece_006.bmp",
+      "contact_mask_b": "boundary_contacts/edge_006_009_piece_009.bmp",
+      "contact_pixels_a": 280,
+      "contact_pixels_b": 280,
+      "contact_pixels": 280,
+      "perimeter_a": 851,
+      "perimeter_b": 699,
+      "contact_ratio": 0.4005722460658083,
+      "is_meaningful_contact": true,
+      "dx_ab": -104,
+      "dy_ab": -198,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 18,
+      "piece_a": 6,
+      "piece_b": 10,
+      "segment_a": 4,
+      "segment_b": 0,
+      "contact_mask_a": "boundary_contacts/edge_006_010_piece_006.bmp",
+      "contact_mask_b": "boundary_contacts/edge_006_010_piece_010.bmp",
+      "contact_pixels_a": 241,
+      "contact_pixels_b": 241,
+      "contact_pixels": 241,
+      "perimeter_a": 851,
+      "perimeter_b": 427,
+      "contact_ratio": 0.5644028103044496,
+      "is_meaningful_contact": true,
+      "dx_ab": 35,
+      "dy_ab": -198,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 19,
+      "piece_a": 7,
+      "piece_b": 11,
+      "segment_a": 3,
+      "segment_b": 3,
+      "contact_mask_a": "boundary_contacts/edge_007_011_piece_007.bmp",
+      "contact_mask_b": "boundary_contacts/edge_007_011_piece_011.bmp",
+      "contact_pixels_a": 171,
+      "contact_pixels_b": 170,
+      "contact_pixels": 170,
+      "perimeter_a": 608,
+      "perimeter_b": 939,
+      "contact_ratio": 0.27960526315789475,
+      "is_meaningful_contact": true,
+      "dx_ab": 296,
+      "dy_ab": 160,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 20,
+      "piece_a": 8,
+      "piece_b": 9,
+      "segment_a": 1,
+      "segment_b": 3,
+      "contact_mask_a": "boundary_contacts/edge_008_009_piece_008.bmp",
+      "contact_mask_b": "boundary_contacts/edge_008_009_piece_009.bmp",
+      "contact_pixels_a": 253,
+      "contact_pixels_b": 253,
+      "contact_pixels": 253,
+      "perimeter_a": 482,
+      "perimeter_b": 699,
+      "contact_ratio": 0.524896265560166,
+      "is_meaningful_contact": true,
+      "dx_ab": 236,
+      "dy_ab": 0,
+      "rotation": 0.0
+    },
+    {
+      "contact_id": 21,
+      "piece_a": 9,
+      "piece_b": 10,
+      "segment_a": 4,
+      "segment_b": 1,
+      "contact_mask_a": "boundary_contacts/edge_009_010_piece_009.bmp",
+      "contact_mask_b": "boundary_contacts/edge_009_010_piece_010.bmp",
+      "contact_pixels_a": 296,
+      "contact_pixels_b": 295,
+      "contact_pixels": 295,
+      "perimeter_a": 699,
+      "perimeter_b": 427,
+      "contact_ratio": 0.6908665105386417,
+      "is_meaningful_contact": true,
+      "dx_ab": 139,
+      "dy_ab": 0,
+      "rotation": 0.0
+    }
+  ]
+}
