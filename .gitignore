@@ -14,3 +14,29 @@ src/stage6_context_graph_rl/models/
 # Generated results
 src/stage6_context_graph_rl/results/
 src/stage6_context_graph_rl/scripts/test.py
+
+# Generated/training artifacts
+src/stage7-rollback-ppo/data/
+src/stage7-rollback-ppo/results/
+src/stage7-rollback-ppo/models/
+**/__pycache__/
+*.pyc
+core
+core.*
+
+# Generated/training artifacts
+src/stage7-rollback-ppo/data/
+src/stage7-rollback-ppo/results/
+src/stage7-rollback-ppo/models/
+**/__pycache__/
+*.pyc
+core
+core.*
+
+# Root datasets
+data/coco/
+
+# Local/generated Stage 7 files
+src/stage7-rollback-ppo/logs/
+src/stage7-rollback-ppo/outputs/
+*.backup
